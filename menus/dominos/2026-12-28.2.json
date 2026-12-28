@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "id": "dominos",
+  "brand": "Domino’s Pizza",
+  "scope": "VN-public",
+  "channel": "web",
+  "scopeLabel": "Web Domino’s · Giá tham khảo toàn quốc",
+  "currency": "VND",
+  "version": "2026-12-28.2",
+  "observed": "2026-12-28",
+  "reviewBy": "2027-01-04",
+  "note": "Cùng bảng giá niêm yết khi tra 59 mã cửa hàng. Xác nhận giá và món còn bán tại cửa hàng. Combo gia đình chỉ để tham khảo.",
+  "sources": {
+    "main": "https://dominos.vn/product-listing",
+    "chicken": "https://dominos.vn/product-listing/Chicken?store-id=",
+    "drinks": "https://dominos.vn/product-listing/Drinks?store-id=",
+    "pasta": "https://dominos.vn/product-listing/Pasta?store-id=",
+    "family": "https://dominos.vn/promotion-listing/family-combo",
+    "stores": "https://dominos.vn/store-locations"
+  },
+  "items": {
+    "pizza_four_12": "Pizza Bộ Tứ Lễ Hội 12″",
+    "pizza_duo_mayo_9": "Pizza Bộ Đôi Hải Sản Mayo & Bò Bơ Gơ 9″",
+    "pizza_duo_pesto_9": "Pizza Bộ Đôi Hải Sản Pesto & Bò Bơ Gơ 9″",
+    "pizza_duo_chicken_9": "Pizza Bộ Đôi Hải Sản Mayo & Gà Phô Mai 9″",
+    "pizza_super_cocktail_9": "Pizza Hải Sản Cocktail Xốt Đôi Siêu Topping 9″",
+    "pizza_super_ocean_9": "Pizza Hải Sản Xốt Mayonnaise Siêu Topping 9″",
+    "pizza_super_bacon_9": "Pizza Bơ Gơ Bò Mỹ Siêu Topping 9″",
+    "pizza_super_pepper_sea_9": "Pizza Hải Sản Nhiệt Đới Xốt Tiêu Siêu Topping 9″",
+    "pizza_super_pesto_9": "Pizza Hải Sản Xốt Pesto Kem Chanh Siêu Topping 9″",
+    "pizza_super_surf_9": "Pizza Bò Và Tôm Nướng Kiểu Mỹ Siêu Topping 9″",
+    "pizza_super_hawaii_9": "Pizza Dăm Bông Dứa Siêu Topping 9″",
+    "pizza_super_pepperoni_9": "Pizza Xúc Xích Ý Siêu Topping 9″",
+    "pizza_pepper_sea_9": "Pizza Hải Sản Nhiệt Đới Xốt Tiêu 9″",
+    "pizza_sea_tomato_9": "Pizza Hải Sản Xốt Cà Chua 9″",
+    "pizza_cocktail_9": "Pizza Hải Sản Cocktail Xốt Đôi 9″",
+    "pizza_ocean_9": "Pizza Hải Sản Xốt Mayonnaise 9″",
+    "pizza_pesto_9": "Pizza Hải Sản Xốt Pesto Kem Chanh 9″",
+    "pizza_surf_9": "Pizza Bò & Tôm Nướng Kiểu Mỹ 9″",
+    "pizza_sausage_cheese_9": "Pizza Xúc Xích Xốt Phô Mai 9″",
+    "pizza_cheesy_chicken_9": "Pizza Gà Phô Mai Thịt Heo Xông Khói 9″",
+    "pizza_crab_9": "Pizza Thanh Cua Dứa Xốt Phô Mai 9″",
+    "pizza_ham_corn_9": "Pizza Dăm Bông Bắp Xốt Phô Mai 9″",
+    "pizza_bacon_cheese_9": "Pizza Phô Mai Thịt Heo Xông Khói 9″",
+    "pizza_extravaganza_9": "Pizza Thập Cẩm Thượng Hạng 9″",
+    "pizza_cheesy_9": "Pizza Ngập Vị Phô Mai Hảo Hạng 9″",
+    "pizza_bacon_9": "Pizza Bơ Gơ Bò Mỹ Xốt Phô Mai 9″",
+    "pizza_veggie_9": "Pizza Rau Củ Thập Cẩm 9″",
+    "pizza_meat_9": "Pizza 5 Loại Thịt Thượng Hạng 9″",
+    "pizza_pepperoni_9": "Pizza Xúc Xích Ý Truyền Thống 9″",
+    "pizza_hawaiian_9": "Pizza Dăm Bông Dứa Kiểu Hawaii 9″",
+    "pizza_cheese_9": "Pizza Phô Mai Truyền Thống 9″",
+    "pizza_mex_popcorn_9": "Pizza Bò Mexico & Gà Viên 9″",
+    "pizza_ham_sausage_9": "Pizza Dăm Bông & Xúc Xích 9″",
+    "bbq_wings": "Cánh gà xốt BBQ kiểu Mỹ (miếng)",
+    "korean_wings": "Cánh gà xốt Hàn Quốc (miếng)",
+    "baked_bites": "Gà viên phô mai đút lò",
+    "korean_bites": "Gà viên xốt Hàn Quốc",
+    "bites_potato": "Gà viên & khoai tây nướng xốt phô mai cay",
+    "pesto_pasta": "Mỳ Ý hải sản xốt Pesto",
+    "beef_pasta": "Mỳ Ý bò bằm xốt Marinara",
+    "cream_pasta": "Mỳ Ý thịt heo xông khói xốt kem",
+    "spicy_pasta": "Mỳ Ý thịt heo xông khói xốt Marinara cay",
+    "sausage_pasta": "Mỳ Ý xúc xích xốt Marinara",
+    "veggie_pasta": "Mỳ Ý rau củ xốt Marinara",
+    "coke": "Coca-Cola 390 ml",
+    "sprite": "Sprite 390 ml",
+    "coke_zero": "Coca-Cola Zero 320 ml",
+    "coke_l": "Coca-Cola 1,5 lít",
+    "zero_l": "Coca-Cola Zero 1,5 lít",
+    "sprite_l": "Sprite 1,5 lít",
+    "fanta_l": "Fanta 1,5 lít",
+    "water": "Nước suối Dasani 510 ml",
+    "peach": "Trà đào hạt chia 350 ml",
+    "passion": "Chanh dây hạt chia 350 ml"
+  },
+  "offers": [
+    {
+      "id": "pizza_four_12",
+      "name": "Pizza Bộ Tứ Lễ Hội 12″",
+      "price": 345000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_four_12": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_duo_mayo_9",
+      "name": "Pizza Bộ Đôi Hải Sản Mayo & Bò Bơ Gơ 9″",
+      "price": 245000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_duo_mayo_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_duo_pesto_9",
+      "name": "Pizza Bộ Đôi Hải Sản Pesto & Bò Bơ Gơ 9″",
+      "price": 245000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_duo_pesto_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_duo_chicken_9",
+      "name": "Pizza Bộ Đôi Hải Sản Mayo & Gà Phô Mai 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_duo_chicken_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_cocktail_9",
+      "name": "Pizza Hải Sản Cocktail Xốt Đôi Siêu Topping 9″",
+      "price": 265000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_cocktail_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_ocean_9",
+      "name": "Pizza Hải Sản Xốt Mayonnaise Siêu Topping 9″",
+      "price": 255000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_ocean_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_bacon_9",
+      "name": "Pizza Bơ Gơ Bò Mỹ Siêu Topping 9″",
+      "price": 255000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_bacon_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_pepper_sea_9",
+      "name": "Pizza Hải Sản Nhiệt Đới Xốt Tiêu Siêu Topping 9″",
+      "price": 255000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_pepper_sea_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_pesto_9",
+      "name": "Pizza Hải Sản Xốt Pesto Kem Chanh Siêu Topping 9″",
+      "price": 265000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_pesto_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_surf_9",
+      "name": "Pizza Bò Và Tôm Nướng Kiểu Mỹ Siêu Topping 9″",
+      "price": 255000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_surf_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_hawaii_9",
+      "name": "Pizza Dăm Bông Dứa Siêu Topping 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_hawaii_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_super_pepperoni_9",
+      "name": "Pizza Xúc Xích Ý Siêu Topping 9″",
+      "price": 255000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_super_pepperoni_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_pepper_sea_9",
+      "name": "Pizza Hải Sản Nhiệt Đới Xốt Tiêu 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_pepper_sea_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_sea_tomato_9",
+      "name": "Pizza Hải Sản Xốt Cà Chua 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_sea_tomato_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_cocktail_9",
+      "name": "Pizza Hải Sản Cocktail Xốt Đôi 9″",
+      "price": 245000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_cocktail_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_ocean_9",
+      "name": "Pizza Hải Sản Xốt Mayonnaise 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_ocean_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_pesto_9",
+      "name": "Pizza Hải Sản Xốt Pesto Kem Chanh 9″",
+      "price": 245000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_pesto_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_surf_9",
+      "name": "Pizza Bò & Tôm Nướng Kiểu Mỹ 9″",
+      "price": 225000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_surf_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_sausage_cheese_9",
+      "name": "Pizza Xúc Xích Xốt Phô Mai 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_sausage_cheese_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_cheesy_chicken_9",
+      "name": "Pizza Gà Phô Mai Thịt Heo Xông Khói 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_cheesy_chicken_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_crab_9",
+      "name": "Pizza Thanh Cua Dứa Xốt Phô Mai 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_crab_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_ham_corn_9",
+      "name": "Pizza Dăm Bông Bắp Xốt Phô Mai 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_ham_corn_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_bacon_cheese_9",
+      "name": "Pizza Phô Mai Thịt Heo Xông Khói 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_bacon_cheese_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_extravaganza_9",
+      "name": "Pizza Thập Cẩm Thượng Hạng 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_extravaganza_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_cheesy_9",
+      "name": "Pizza Ngập Vị Phô Mai Hảo Hạng 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_cheesy_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_bacon_9",
+      "name": "Pizza Bơ Gơ Bò Mỹ Xốt Phô Mai 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_bacon_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_veggie_9",
+      "name": "Pizza Rau Củ Thập Cẩm 9″",
+      "price": 165000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_veggie_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_meat_9",
+      "name": "Pizza 5 Loại Thịt Thượng Hạng 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_meat_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_pepperoni_9",
+      "name": "Pizza Xúc Xích Ý Truyền Thống 9″",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_pepperoni_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_hawaiian_9",
+      "name": "Pizza Dăm Bông Dứa Kiểu Hawaii 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_hawaiian_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_cheese_9",
+      "name": "Pizza Phô Mai Truyền Thống 9″",
+      "price": 165000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_cheese_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_mex_popcorn_9",
+      "name": "Pizza Bò Mexico & Gà Viên 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_mex_popcorn_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "pizza_ham_sausage_9",
+      "name": "Pizza Dăm Bông & Xúc Xích 9″",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "pizza_ham_sausage_9": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "bbq_wings_4",
+      "name": "Cánh gà xốt BBQ kiểu Mỹ 4 miếng",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "bbq_wings": 4
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "bbq_wings_6",
+      "name": "Cánh gà xốt BBQ kiểu Mỹ 6 miếng",
+      "price": 129000,
+      "kind": "fixed",
+      "qty": {
+        "bbq_wings": 6
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "korean_wings_4",
+      "name": "Cánh gà xốt Hàn Quốc 4 miếng",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "korean_wings": 4
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "korean_wings_6",
+      "name": "Cánh gà xốt Hàn Quốc 6 miếng",
+      "price": 129000,
+      "kind": "fixed",
+      "qty": {
+        "korean_wings": 6
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "baked_bites",
+      "name": "Gà viên phô mai đút lò",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "baked_bites": 1
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "korean_bites",
+      "name": "Gà viên xốt Hàn Quốc",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "korean_bites": 1
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "bites_potato",
+      "name": "Gà viên & khoai tây nướng xốt phô mai cay",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "bites_potato": 1
+      },
+      "source": "chicken"
+    },
+    {
+      "id": "pesto_pasta",
+      "name": "Mỳ Ý hải sản xốt Pesto",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "pesto_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "beef_pasta",
+      "name": "Mỳ Ý bò bằm xốt Marinara",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "beef_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "cream_pasta",
+      "name": "Mỳ Ý thịt heo xông khói xốt kem",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "cream_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "spicy_pasta",
+      "name": "Mỳ Ý thịt heo xông khói xốt Marinara cay",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "spicy_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "sausage_pasta",
+      "name": "Mỳ Ý xúc xích xốt Marinara",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "sausage_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "veggie_pasta",
+      "name": "Mỳ Ý rau củ xốt Marinara",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "veggie_pasta": 1
+      },
+      "source": "pasta"
+    },
+    {
+      "id": "coke",
+      "name": "Coca-Cola 390 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "coke": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite 390 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "sprite": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "coke_zero",
+      "name": "Coca-Cola Zero 320 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "coke_zero": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "coke_l",
+      "name": "Coca-Cola 1,5 lít",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "coke_l": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "zero_l",
+      "name": "Coca-Cola Zero 1,5 lít",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "zero_l": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "sprite_l",
+      "name": "Sprite 1,5 lít",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "sprite_l": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "fanta_l",
+      "name": "Fanta 1,5 lít",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "fanta_l": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "water",
+      "name": "Nước suối Dasani 510 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "water": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "peach",
+      "name": "Trà đào hạt chia 350 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "peach": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "passion",
+      "name": "Chanh dây hạt chia 350 ml",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "passion": 1
+      },
+      "source": "drinks"
+    },
+    {
+      "id": "family_279",
+      "name": "Combo gia đình 279K",
+      "price": 279000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "1 pizza M, gà viên đút lò và 2 thức uống nhỏ. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    },
+    {
+      "id": "family_299",
+      "name": "Combo gia đình 299K",
+      "price": 299000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "1 pizza M, mỳ Ý nhóm 109.000 ₫ và 2 thức uống nhỏ. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    },
+    {
+      "id": "family_339",
+      "name": "Combo gia đình 339K",
+      "price": 339000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "1 pizza M, cánh gà, mỳ Ý nhóm 89.000 ₫ và 2 thức uống nhỏ. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    },
+    {
+      "id": "family_359",
+      "name": "Combo gia đình 359K",
+      "price": 359000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "1 pizza M, cánh gà, mỳ Ý nhóm 109.000 ₫ và 2 thức uống nhỏ. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    },
+    {
+      "id": "family_429",
+      "name": "Combo gia đình 429K",
+      "price": 429000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "2 pizza M, gà viên đút lò, món tráng miệng và 1 thức uống lớn. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    },
+    {
+      "id": "family_449",
+      "name": "Combo gia đình 449K",
+      "price": 449000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "family",
+      "condition": "2 pizza M, mỳ Ý nhóm 109.000 ₫, món tráng miệng và 1 thức uống lớn. Cần chọn cửa hàng để chốt món. Không cộng với khuyến mãi khác."
+    }
+  ],
+  "example": {
+    "bbq_wings": 12
+  }
+}

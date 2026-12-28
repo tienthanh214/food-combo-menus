@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "id": "bonchon-web",
+  "brand": "Bonchon · Web",
+  "scope": "VN-public",
+  "channel": "web",
+  "scopeLabel": "Web Bonchon · Chưa chọn chi nhánh",
+  "currency": "VND",
+  "version": "2026-12-28.1",
+  "observed": "2026-12-28",
+  "reviewBy": "2027-01-04",
+  "note": "Theo mô tả sản phẩm trên web Bonchon. Xác nhận số miếng tại quán. Phần gà không xương trên web khác hướng dẫn của AEON Tân Phú.",
+  "sources": {
+    "main": "https://bonchon.com.vn/thuc-don",
+    "sides": "https://bonchon.com.vn/thuc-don?field_loai_san_pham_target_id=809",
+    "drinks": "https://bonchon.com.vn/thuc-don?field_loai_san_pham_target_id=812",
+    "slaw": "https://bonchon.com.vn/thuc-don?field_loai_san_pham_target_id=809&page=1",
+    "chicken_s": "https://bonchon.com.vn/ga-ran-bonchon/combo-ga-s",
+    "chicken_m": "https://bonchon.com.vn/ga-ran-bonchon/combo-ga-m",
+    "chicken_l": "https://bonchon.com.vn/ga-ran-bonchon/combo-ga-l",
+    "drum_2": "https://bonchon.com.vn/ga-ran-bonchon/dui-ga-ran-s",
+    "drum_4": "https://bonchon.com.vn/ga-ran-bonchon/dui-ga-m",
+    "drum_6": "https://bonchon.com.vn/ga-ran-bonchon/dui-ga-l",
+    "wings_4": "https://bonchon.com.vn/ga-ran-bonchon/khuyu-canh-ga-ran-s",
+    "wings_8": "https://bonchon.com.vn/ga-ran-bonchon/khuyu-canh-ga-m",
+    "wings_16": "https://bonchon.com.vn/ga-ran-bonchon/khuyu-canh-ga-l",
+    "tender_3": "https://bonchon.com.vn/ga-ran-bonchon/ga-ran-khong-xuong-s",
+    "tender_6": "https://bonchon.com.vn/ga-ran-bonchon/ga-khong-xuong-m",
+    "tender_9": "https://bonchon.com.vn/ga-ran-bonchon/ga-khong-xuong-l",
+    "half": "https://bonchon.com.vn/combo-tiec/combo-ga-nua-con",
+    "whole": "https://bonchon.com.vn/combo-tiec/combo-ga-nguyen-con",
+    "crunch_club": "https://bonchon.com.vn/combo-tiec/combo-crunch-club",
+    "crunch_party": "https://bonchon.com.vn/combo-tiec/combo-crunch-party",
+    "crunch_loud": "https://bonchon.com.vn/combo-tiec/combo-crunch-out-loud",
+    "wings_lover": "https://bonchon.com.vn/combo-tiet-kiem/combo-ga-ran-wings-lover"
+  },
+  "items": {
+    "tender": "Gà không xương (miếng)",
+    "wings": "Khuỷu cánh gà (miếng)",
+    "drum": "Đùi gà (miếng)",
+    "radish": "Củ cải muối chua",
+    "rice": "Cơm trắng",
+    "slaw": "Bắp cải trộn mayo",
+    "kimchi": "Kimchi Hàn Quốc",
+    "kimchi_slaw": "Bắp cải trộn kimchi",
+    "miso": "Súp Miso",
+    "pepsi_can": "Pepsi lon",
+    "seven_can": "7Up lon",
+    "mirinda_can": "Mirinda lon",
+    "aquafina": "Nước suối Aquafina",
+    "seasoned_fries": "Khoai tây lắc Bonchon",
+    "cut_chicken": "Gà chặt nguyên con (miếng)"
+  },
+  "offers": [
+    {
+      "id": "chicken_s",
+      "name": "Combo Gà (S)",
+      "price": 139000,
+      "qty": {
+        "wings": 4,
+        "drum": 1
+      },
+      "kind": "fixed",
+      "source": "chicken_s"
+    },
+    {
+      "id": "chicken_m",
+      "name": "Combo Gà (M)",
+      "price": 229000,
+      "qty": {
+        "wings": 6,
+        "drum": 2
+      },
+      "kind": "fixed",
+      "source": "chicken_m"
+    },
+    {
+      "id": "chicken_l",
+      "name": "Combo Gà (L)",
+      "price": 339000,
+      "qty": {
+        "wings": 8,
+        "drum": 3
+      },
+      "kind": "fixed",
+      "source": "chicken_l"
+    },
+    {
+      "id": "drum_2",
+      "name": "Đùi Gà (S) · 2 miếng",
+      "price": 99000,
+      "qty": {
+        "drum": 2
+      },
+      "kind": "fixed",
+      "source": "drum_2"
+    },
+    {
+      "id": "drum_4",
+      "name": "Đùi Gà (M) · 4 miếng",
+      "price": 189000,
+      "qty": {
+        "drum": 4
+      },
+      "kind": "fixed",
+      "source": "drum_4"
+    },
+    {
+      "id": "drum_6",
+      "name": "Đùi Gà (L) · 6 miếng",
+      "price": 289000,
+      "qty": {
+        "drum": 6
+      },
+      "kind": "fixed",
+      "source": "drum_6"
+    },
+    {
+      "id": "wings_4",
+      "name": "Khuỷu Cánh Gà (S) · 4 miếng",
+      "price": 89000,
+      "qty": {
+        "wings": 4
+      },
+      "kind": "fixed",
+      "source": "wings_4"
+    },
+    {
+      "id": "wings_8",
+      "name": "Khuỷu Cánh Gà (M) · 8 miếng",
+      "price": 179000,
+      "qty": {
+        "wings": 8
+      },
+      "kind": "fixed",
+      "source": "wings_8"
+    },
+    {
+      "id": "wings_16",
+      "name": "Khuỷu Cánh Gà (L) · 16 miếng",
+      "price": 349000,
+      "qty": {
+        "wings": 16
+      },
+      "kind": "fixed",
+      "source": "wings_16"
+    },
+    {
+      "id": "tender_3",
+      "name": "Gà Không Xương (S) · 3 miếng",
+      "price": 79000,
+      "qty": {
+        "tender": 3
+      },
+      "kind": "fixed",
+      "source": "tender_3"
+    },
+    {
+      "id": "tender_6",
+      "name": "Gà Không Xương (M) · 6 miếng",
+      "price": 149000,
+      "qty": {
+        "tender": 6
+      },
+      "kind": "fixed",
+      "source": "tender_6"
+    },
+    {
+      "id": "tender_9",
+      "name": "Gà Không Xương (L) · 9 miếng",
+      "price": 209000,
+      "qty": {
+        "tender": 9
+      },
+      "kind": "fixed",
+      "source": "tender_9"
+    },
+    {
+      "id": "half",
+      "name": "Combo Gà Nửa Con",
+      "price": 299000,
+      "qty": {
+        "cut_chicken": 10,
+        "seasoned_fries": 1
+      },
+      "kind": "fixed",
+      "source": "half"
+    },
+    {
+      "id": "whole",
+      "name": "Combo Gà Nguyên Con",
+      "price": 559000,
+      "qty": {
+        "cut_chicken": 20,
+        "seasoned_fries": 2
+      },
+      "kind": "fixed",
+      "source": "whole"
+    },
+    {
+      "id": "crunch_club",
+      "name": "Combo Crunch Club",
+      "price": 459000,
+      "qty": {
+        "tender": 6,
+        "wings": 6,
+        "drum": 3
+      },
+      "kind": "fixed",
+      "source": "crunch_club"
+    },
+    {
+      "id": "crunch_party",
+      "name": "Combo Crunch Party",
+      "price": 709000,
+      "qty": {
+        "tender": 11,
+        "wings": 12,
+        "drum": 6
+      },
+      "kind": "fixed",
+      "source": "crunch_party"
+    },
+    {
+      "id": "crunch_loud",
+      "name": "Combo Crunch Out Loud",
+      "price": 879000,
+      "qty": {
+        "tender": 15,
+        "wings": 16,
+        "drum": 8
+      },
+      "kind": "fixed",
+      "source": "crunch_loud"
+    },
+    {
+      "id": "wings_lover",
+      "name": "Combo Wings Lover",
+      "price": 399000,
+      "qty": {
+        "tender": 3,
+        "wings": 16
+      },
+      "kind": "fixed",
+      "source": "wings_lover"
+    },
+    {
+      "id": "radish",
+      "name": "Củ cải muối chua",
+      "price": 10000,
+      "qty": {
+        "radish": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    },
+    {
+      "id": "rice",
+      "name": "Cơm trắng",
+      "price": 17000,
+      "qty": {
+        "rice": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    },
+    {
+      "id": "slaw",
+      "name": "Bắp cải trộn mayo",
+      "price": 19000,
+      "qty": {
+        "slaw": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    },
+    {
+      "id": "kimchi",
+      "name": "Kimchi Hàn Quốc",
+      "price": 19000,
+      "qty": {
+        "kimchi": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    },
+    {
+      "id": "kimchi_slaw",
+      "name": "Bắp cải trộn kimchi",
+      "price": 25000,
+      "qty": {
+        "kimchi_slaw": 1
+      },
+      "kind": "fixed",
+      "source": "slaw"
+    },
+    {
+      "id": "miso",
+      "name": "Súp Miso",
+      "price": 39000,
+      "qty": {
+        "miso": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    },
+    {
+      "id": "pepsi_can",
+      "name": "Pepsi lon",
+      "price": 30000,
+      "qty": {
+        "pepsi_can": 1
+      },
+      "kind": "fixed",
+      "source": "drinks"
+    },
+    {
+      "id": "seven_can",
+      "name": "7Up lon",
+      "price": 30000,
+      "qty": {
+        "seven_can": 1
+      },
+      "kind": "fixed",
+      "source": "drinks"
+    },
+    {
+      "id": "mirinda_can",
+      "name": "Mirinda lon",
+      "price": 30000,
+      "qty": {
+        "mirinda_can": 1
+      },
+      "kind": "fixed",
+      "source": "drinks"
+    },
+    {
+      "id": "aquafina",
+      "name": "Nước suối Aquafina",
+      "price": 20000,
+      "qty": {
+        "aquafina": 1
+      },
+      "kind": "fixed",
+      "source": "drinks"
+    },
+    {
+      "id": "seasoned_fries",
+      "name": "Khoai tây lắc Bonchon",
+      "price": 59000,
+      "qty": {
+        "seasoned_fries": 1
+      },
+      "kind": "fixed",
+      "source": "sides"
+    }
+  ],
+  "example": {
+    "wings": 16,
+    "tender": 3
+  }
+}
