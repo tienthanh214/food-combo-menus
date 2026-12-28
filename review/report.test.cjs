@@ -72,11 +72,62 @@ test('eight brands and 18 separate price scopes go through the same report',asyn
     menuId:kfc.id,scope:kfc.scope,channel:kfc.channel,observed:today,
     pages:[{source:kfc.sources.chicken,rows:[{name:'Test listing',price:106000}]}]
   }));
+  const popeyes=get('popeyes');
+  fs.writeFileSync(path.join(input,'popeyes.json'),JSON.stringify({
+    menuId:popeyes.id,scope:popeyes.scope,channel:popeyes.channel,observed:today,
+    pages:[{source:popeyes.sources.main,rows:[{offerId:'p1102',name:'1 miếng gà giòn',price:39000}]}]
+  }));
   const report=await run(output,{input,today,offline:true});
   assert.equal(report.menus.length,18);
   assert.equal(new Set(report.menus.map(m=>m.brand)).size,8);
   assert.equal(report.menus.find(m=>m.id==='kfc').other.length,1);
   assert.ok(report.menus.filter(m=>m.context).every(m=>m.sources[0].status==='capture-needed'));
-  assert.deepEqual(fs.readdirSync(output).sort(),['report.json','report.md']);
+  assert.deepEqual(fs.readdirSync(output).sort(),['popeyes.draft.json','report.json','report.md']);
+  const proposal=JSON.parse(fs.readFileSync(path.join(output,'popeyes.draft.json')));
+  assert.equal(proposal.offers.find(x=>x.id==='p1102').price,39000);
+  assert.throws(()=>validate(proposal),/pendingReview/);
+  assert.equal(get('popeyes').offers.find(x=>x.id==='p1102').price,38000);
   fs.rmSync(tmp,{recursive:true,force:true});
+});
+
+test('official McDonald’s capture keeps four Big Mac prices separate',async()=>{
+  const {mcdonaldsGroups}=require('./report.cjs');
+  const rows=['Burger Big Mac Dine in: 76,000 VNĐ Dine in Tan Son Nhat: 86,000 VNĐ Delivery: 79,000 VNĐ Tourist Stores: 79,000 VNĐ'];
+  const source=get('mcdonalds').sources.main;
+  const {build}=require('../import-mcdonalds.cjs');
+  const parsed=build({observed:today,categories:{chinh_banh_burger:{url:source,rows}}});
+  for(const suffix of ['','-airport','-delivery','-tourist']){
+    const menu=get('mcdonalds'+suffix);
+    const result=compare(menu,mcdonaldsGroups(menu,parsed,today));
+    assert.equal(result.matched,1);
+    assert.deepEqual(result.changes.map(x=>x.price),suffix==='-airport'?[86000]:[]);
+  }
+});
+
+test('the browser extractors preserve identifiers, delivery scope and promotion ambiguity',{
+  skip:process.env.MENU_REVIEW_BROWSER_TEST!=='1'
+},async()=>{
+  const {extractJollibee,extractPopeyes}=require('./sources.cjs');
+  const browser=await require('playwright').chromium.launch();
+  try{
+    const page=await browser.newPage();
+    await page.setContent('<html lang="vi"><ul><li class="product-item">'
+      +'<strong class="product-item-name-text">1 miếng Gà Giòn Vui Vẻ</strong>'
+      +'<div class="product-item-description">1 Gà + 1 Tương</div>'
+      +'<span data-price-type="finalPrice" data-price-amount="33000"><span class="price">33,000 ₫</span></span>'
+      +'</li></ul></html>');
+    const jollibee=(await page.evaluate(extractJollibee)).map(listing);
+    assert.equal(jollibee[0].price,33000);
+    assert.equal(jollibee[0].details,'1 Gà + 1 Tương');
+    await page.setContent('<main><div role="tab" aria-selected="true">Giao hàng tận nơi</div>'
+      +'<div role="tabpanel"><input></div>'
+      +'<div class="product-card"><img alt="Crispy Chicken-1102"><div class="product-name">1 miếng gà giòn</div><p>38.000 <span>đ</span></p></div>'
+      +'<div class="product-card"><img alt="Promotion-777"><div class="product-name">Deal 39K</div><p>65.000 <span>đ</span></p></div></main>');
+    const popeyes=(await page.evaluate(extractPopeyes)).map(listing);
+    assert.equal(popeyes[0].offerId,'p1102');
+    assert.equal(popeyes[0].price,38000);
+    assert.equal(popeyes[1].note,'Promotion or ambiguous displayed price');
+    await page.locator('input').fill('Address-selected test');
+    await assert.rejects(page.evaluate(extractPopeyes),/before selecting an address/);
+  }finally{await browser.close()}
 });

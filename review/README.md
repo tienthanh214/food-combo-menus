@@ -1,6 +1,6 @@
 # Scheduled menu review
 
-GitHub Actions runs the check daily at about 03:17 Vietnam time and on demand. It reports all catalog menus, including each McDonald’s period and price group. The published catalog stays in the separate Pages workflow. The review job can read the repo and upload its report.
+GitHub Actions runs the check daily at about 03:17 Vietnam time and on demand. It reports all catalog menus, including each McDonald’s period and price group. The published catalog stays in the separate Pages workflow. The review job can read the repo and upload its report. The first GitHub-hosted run received HTTP 403 when checking crawl rules at Jollibee and Popeyes. The job reported both sources as unavailable.
 
 Open **Actions → Check menus for review**. The run summary shows coverage, price changes and source failures. The `menu-review` artifact contains the full report, including possible new and missing items, source links and proposed drafts where a price changed.
 
@@ -35,8 +35,8 @@ For McDonald’s, a category export in the format accepted by `import-mcdonalds.
 
 ```sh
 npm ci --prefix review
-node --test review/report.test.cjs
 review/node_modules/.bin/playwright install --only-shell chromium
+MENU_REVIEW_BROWSER_TEST=1 node --test review/report.test.cjs
 node review/report.cjs NEW_REPORT_DIRECTORY
 ```
 

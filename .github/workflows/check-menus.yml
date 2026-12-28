@@ -29,8 +29,10 @@ jobs:
         with:
           node-version: "24"
       - run: npm ci --prefix review
-      - run: node --test review/report.test.cjs
       - run: review/node_modules/.bin/playwright install --with-deps --only-shell chromium
+      - run: node --test review/report.test.cjs
+        env:
+          MENU_REVIEW_BROWSER_TEST: "1"
       - run: node review/report.cjs menu-review
       - run: cat menu-review/report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v6
