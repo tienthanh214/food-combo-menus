@@ -4,6 +4,10 @@ const {setTimeout:pause}=require('node:timers/promises');
 const userAgent='GoigonMenuReview/1.0 (+https://github.com/tienthanh214/food-combo-menus)';
 
 const captureOnly={
+  'burger-king':'Use a capture of the published web prices and the exact combo option list.',
+  bonchon:'Use a capture of Bonchon AEON Tân Phú dine-in prices and portion counts.',
+  'texas-chicken':'Use a capture or authorized feed for the Trần Thủ Độ beFood branch.',
+  dominos:'Use a capture of the public web menu, with exact store options for family bundles.',
   kfc:'Site terms restrict automated access. Use an authorized feed or a reviewer capture.',
   lotteria:'Use a reviewer capture or an authorized feed for the exact product and channel.',
   'pizza-company':'Site terms restrict automated access. Use an authorized feed or a reviewer capture.',

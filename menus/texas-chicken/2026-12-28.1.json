@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "id": "texas-chicken",
+  "brand": "Texas Chicken",
+  "scope": "HN-tran-thu-do-befood",
+  "channel": "delivery",
+  "scopeLabel": "beFood · Trần Thủ Độ, Hà Nội",
+  "currency": "VND",
+  "version": "2026-12-28.1",
+  "observed": "2026-12-28",
+  "reviewBy": "2027-01-04",
+  "note": "Giá beFood của riêng chi nhánh Trần Thủ Độ. Gà truyền thống không khóa vị cay. Món ăn kèm tiêu chuẩn không quy đổi sang cỡ vừa. Chưa gồm phí giao hàng, mã giảm giá hoặc phí khác.",
+  "sources": {
+    "main": "https://food.be.com.vn/ha-noi/ga-ran-texas-chicken-tran-thu-do-154025"
+  },
+  "items": {
+    "chicken": "Gà rán truyền thống (miếng)",
+    "tender": "Gà giòn không xương (miếng)",
+    "wings": "Khuỷu cánh gà giòn cay (miếng)",
+    "biscuit": "Bánh quy bơ mật ong (cái)",
+    "orange_biscuit": "Bánh quy bơ sốt cam (cái)",
+    "garlic": "Gà xốt bơ tỏi và thảo mộc (miếng)",
+    "coke_zero": "Coca-Cola Zero Sugar 390 ml",
+    "water": "Nước suối Dasani 500 ml",
+    "fries": "Khoai tây chiên vừa",
+    "slaw": "Bắp cải trộn vừa",
+    "mash": "Khoai tây nghiền vừa",
+    "fries_l": "Khoai tây chiên lớn",
+    "slaw_l": "Bắp cải trộn lớn",
+    "mash_l": "Khoai tây nghiền lớn",
+    "cheese_fries": "Khoai tây chiên phô mai",
+    "rice": "Cơm trắng",
+    "wrap": "Bánh cuộn Tex (chọn vị)",
+    "wrap_mex": "Bánh cuộn Mexicana (chọn vị)",
+    "shrimp": "Burger tôm (chọn vị)",
+    "tex": "Burger Tex Supreme (chọn vị)",
+    "mex": "Burger Mexicana (chọn vị)",
+    "buffalo": "Gà xốt cay Buffalo (miếng)",
+    "tom_yum": "Gà xốt Tom Yum (miếng)",
+    "tamarind": "Gà xốt me cay (miếng)",
+    "fries_std": "Khoai tây chiên tiêu chuẩn",
+    "slaw_std": "Bắp cải trộn tiêu chuẩn",
+    "mash_std": "Khoai tây nghiền tiêu chuẩn",
+    "medium_side": "Món kèm vừa bất kỳ"
+  },
+  "offers": [
+    {
+      "id": "chicken_1",
+      "name": "Gà rán truyền thống 1 miếng · chọn vị",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "chicken_5",
+      "name": "Gà rán truyền thống 5 miếng",
+      "price": 189000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 5
+      },
+      "source": "main"
+    },
+    {
+      "id": "chicken_9",
+      "name": "Gà rán truyền thống 9 miếng",
+      "price": 329000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 9
+      },
+      "source": "main"
+    },
+    {
+      "id": "chicken_12",
+      "name": "Gà rán truyền thống 12 miếng",
+      "price": 419000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 12
+      },
+      "source": "main"
+    },
+    {
+      "id": "tender_6",
+      "name": "Gà giòn không xương 6 miếng",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 6
+      },
+      "source": "main"
+    },
+    {
+      "id": "wings_6",
+      "name": "Khuỷu cánh gà giòn cay 6 miếng",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "wings": 6
+      },
+      "source": "main"
+    },
+    {
+      "id": "biscuit_1",
+      "name": "Bánh quy bơ mật ong 1 cái",
+      "price": 12000,
+      "kind": "fixed",
+      "qty": {
+        "biscuit": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "biscuit_3",
+      "name": "Bánh quy bơ mật ong 3 cái",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "biscuit": 3
+      },
+      "source": "main"
+    },
+    {
+      "id": "biscuit_5",
+      "name": "Bánh quy bơ mật ong 5 cái",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "biscuit": 5
+      },
+      "source": "main"
+    },
+    {
+      "id": "orange_biscuit_1",
+      "name": "Bánh quy bơ sốt cam 1 cái",
+      "price": 19000,
+      "kind": "fixed",
+      "qty": {
+        "orange_biscuit": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "orange_biscuit_2",
+      "name": "Bánh quy bơ sốt cam 2 cái",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "orange_biscuit": 2
+      },
+      "source": "main"
+    },
+    {
+      "id": "orange_biscuit_5",
+      "name": "Bánh quy bơ sốt cam 5 cái",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "orange_biscuit": 5
+      },
+      "source": "main"
+    },
+    {
+      "id": "garlic_1",
+      "name": "Gà xốt bơ tỏi và thảo mộc 1 miếng",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "garlic": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "garlic_3",
+      "name": "Gà xốt bơ tỏi và thảo mộc 3 miếng",
+      "price": 139000,
+      "kind": "fixed",
+      "qty": {
+        "garlic": 3
+      },
+      "source": "main"
+    },
+    {
+      "id": "garlic_7",
+      "name": "Gà xốt bơ tỏi và thảo mộc 7 miếng",
+      "price": 319000,
+      "kind": "fixed",
+      "qty": {
+        "garlic": 7
+      },
+      "source": "main"
+    },
+    {
+      "id": "garlic_11",
+      "name": "Gà xốt bơ tỏi và thảo mộc 11 miếng",
+      "price": 479000,
+      "kind": "fixed",
+      "qty": {
+        "garlic": 11
+      },
+      "source": "main"
+    },
+    {
+      "id": "coke_zero",
+      "name": "Coca-Cola Zero Sugar 390 ml",
+      "price": 27000,
+      "kind": "fixed",
+      "qty": {
+        "coke_zero": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "water",
+      "name": "Nước suối Dasani 500 ml",
+      "price": 22000,
+      "kind": "fixed",
+      "qty": {
+        "water": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "fries",
+      "name": "Khoai tây chiên vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "fries": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "slaw",
+      "name": "Bắp cải trộn vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "slaw": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "mash",
+      "name": "Khoai tây nghiền vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "mash": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "fries_l",
+      "name": "Khoai tây chiên lớn",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "fries_l": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "slaw_l",
+      "name": "Bắp cải trộn lớn",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "slaw_l": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "mash_l",
+      "name": "Khoai tây nghiền lớn",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "mash_l": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "cheese_fries",
+      "name": "Khoai tây chiên phô mai",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "cheese_fries": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "rice",
+      "name": "Cơm trắng",
+      "price": 10000,
+      "kind": "fixed",
+      "qty": {
+        "rice": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "wrap",
+      "name": "Bánh cuộn Tex (chọn vị)",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "wrap": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "wrap_mex",
+      "name": "Bánh cuộn Mexicana (chọn vị)",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "wrap_mex": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "shrimp",
+      "name": "Burger tôm (chọn vị)",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "shrimp": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "tex",
+      "name": "Burger Tex Supreme (chọn vị)",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "tex": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "mex",
+      "name": "Burger Mexicana (chọn vị)",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "mex": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "buffalo",
+      "name": "Gà xốt cay Buffalo (miếng)",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "buffalo": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "tom_yum",
+      "name": "Gà xốt Tom Yum (miếng)",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "tom_yum": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "tamarind",
+      "name": "Gà xốt me cay (miếng)",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "tamarind": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "combo_2",
+      "name": "Combo gà rán truyền thống 2 miếng · Chọn khoai chiên",
+      "price": 119000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 2,
+        "biscuit": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo gà rán truyền thống 2 miếng · Chọn bắp cải trộn",
+          "price": 119000,
+          "qty": {
+            "chicken": 2,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo gà rán truyền thống 2 miếng · Chọn khoai nghiền",
+          "price": 119000,
+          "qty": {
+            "chicken": 2,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "combo_3",
+      "name": "Combo gà rán truyền thống 3 miếng · Chọn khoai chiên",
+      "price": 149000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 3,
+        "biscuit": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo gà rán truyền thống 3 miếng · Chọn bắp cải trộn",
+          "price": 149000,
+          "qty": {
+            "chicken": 3,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo gà rán truyền thống 3 miếng · Chọn khoai nghiền",
+          "price": 149000,
+          "qty": {
+            "chicken": 3,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "sampler",
+      "name": "Combo Tex Sampler · Chọn khoai chiên",
+      "price": 119000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 1,
+        "tender": 2,
+        "biscuit": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo Tex Sampler · Chọn bắp cải trộn",
+          "price": 119000,
+          "qty": {
+            "chicken": 1,
+            "tender": 2,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo Tex Sampler · Chọn khoai nghiền",
+          "price": 119000,
+          "qty": {
+            "chicken": 1,
+            "tender": 2,
+            "biscuit": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrap_combo",
+      "name": "Combo bánh cuộn Tex · Chọn khoai chiên",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "wrap": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo bánh cuộn Tex · Chọn bắp cải trộn",
+          "price": 89000,
+          "qty": {
+            "wrap": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo bánh cuộn Tex · Chọn khoai nghiền",
+          "price": 89000,
+          "qty": {
+            "wrap": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "wrap_mex_combo",
+      "name": "Combo bánh cuộn Mexicana · Chọn khoai chiên",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "wrap_mex": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo bánh cuộn Mexicana · Chọn bắp cải trộn",
+          "price": 99000,
+          "qty": {
+            "wrap_mex": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo bánh cuộn Mexicana · Chọn khoai nghiền",
+          "price": 99000,
+          "qty": {
+            "wrap_mex": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "shrimp_combo",
+      "name": "Combo burger tôm · Chọn khoai chiên",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "shrimp": 1,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo burger tôm · Chọn bắp cải trộn",
+          "price": 79000,
+          "qty": {
+            "shrimp": 1,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo burger tôm · Chọn khoai nghiền",
+          "price": 79000,
+          "qty": {
+            "shrimp": 1,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "tender_combo",
+      "name": "Combo gà không xương 3 miếng · Chọn khoai chiên",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 3,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo gà không xương 3 miếng · Chọn bắp cải trộn",
+          "price": 79000,
+          "qty": {
+            "tender": 3,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo gà không xương 3 miếng · Chọn khoai nghiền",
+          "price": 79000,
+          "qty": {
+            "tender": 3,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "wings_combo",
+      "name": "Combo khuỷu cánh giòn cay 5 miếng · Chọn khoai chiên",
+      "price": 95000,
+      "kind": "fixed",
+      "qty": {
+        "wings": 5,
+        "coke_zero": 1,
+        "fries_std": 1
+      },
+      "source": "main",
+      "variants": [
+        {
+          "name": "Combo khuỷu cánh giòn cay 5 miếng · Chọn bắp cải trộn",
+          "price": 95000,
+          "qty": {
+            "wings": 5,
+            "coke_zero": 1,
+            "slaw_std": 1
+          }
+        },
+        {
+          "name": "Combo khuỷu cánh giòn cay 5 miếng · Chọn khoai nghiền",
+          "price": 95000,
+          "qty": {
+            "wings": 5,
+            "coke_zero": 1,
+            "mash_std": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "medium_side",
+      "name": "Món kèm vừa · Chọn một trong ba món",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "medium_side": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "combo_6",
+      "name": "Combo gà rán truyền thống 6 miếng",
+      "price": 359000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 6,
+        "wings": 3,
+        "medium_side": 2,
+        "biscuit": 2,
+        "coke_zero": 3
+      },
+      "source": "main"
+    },
+    {
+      "id": "combo_8",
+      "name": "Combo gà rán truyền thống 8 miếng",
+      "price": 469000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 8,
+        "wings": 4,
+        "medium_side": 3,
+        "biscuit": 3,
+        "coke_zero": 4
+      },
+      "source": "main"
+    },
+    {
+      "id": "rom_ra",
+      "name": "Combo Rôm Rả",
+      "price": 179000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Giá giảm trên kênh giao hàng, cần xác nhận điều kiện."
+    },
+    {
+      "id": "hop_ca",
+      "name": "Combo Hợp Cạ",
+      "price": 199000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Có dòng flash sale và dòng thường; cần xác nhận điều kiện."
+    },
+    {
+      "id": "flash_99",
+      "name": "Combo 99K",
+      "price": 99000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Ưu đãi công bố theo khu vực/trạng thái giao hàng."
+    }
+  ],
+  "example": {
+    "chicken": 3,
+    "biscuit": 1,
+    "coke_zero": 1
+  }
+}

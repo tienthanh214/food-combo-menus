@@ -63,7 +63,7 @@ test('robots denial skips every page and restricted sources use captures',async(
   assert.equal(capture[0].status,'capture-needed');
 });
 
-test('eight brands and 18 separate price scopes go through the same report',async()=>{
+test('all catalog brands and distinct price scopes go through the same report',async()=>{
   const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'goigon-review-'));
   const input=path.join(tmp,'input'),output=path.join(tmp,'out');
   fs.mkdirSync(input);
@@ -78,8 +78,7 @@ test('eight brands and 18 separate price scopes go through the same report',asyn
     pages:[{source:popeyes.sources.main,rows:[{offerId:'p1102',name:'1 miếng gà giòn',price:39000}]}]
   }));
   const report=await run(output,{input,today,offline:true});
-  assert.equal(report.menus.length,18);
-  assert.equal(new Set(report.menus.map(m=>m.brand)).size,8);
+  assert.deepEqual(report.menus.map(m=>m.id),menus.map(m=>m.id));
   assert.equal(report.menus.find(m=>m.id==='kfc').other.length,1);
   assert.ok(report.menus.filter(m=>m.context).every(m=>m.sources[0].status==='capture-needed'));
   assert.deepEqual(fs.readdirSync(output).sort(),['popeyes.draft.json','report.json','report.md']);
@@ -161,7 +160,7 @@ test('one configured feed covers every scope and produces a draft only after a r
     const unchanged=path.join(tmp,'unchanged');
     const first=await run(unchanged,opts);
     assert.equal(requests,1);
-    assert.equal(first.menus.length,18);
+    assert.equal(first.menus.length,menus.length);
     assert.ok(first.menus.every(menu=>menu.matched===1&&menu.changes.length===0&&menu.sources[0].origin==='authorized feed'));
     assert.deepEqual(fs.readdirSync(unchanged).sort(),['report.json','report.md']);
     assert.ok(!JSON.stringify(first).includes('test-only-secret'));

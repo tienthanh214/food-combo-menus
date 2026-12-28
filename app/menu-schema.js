@@ -13,6 +13,7 @@ const MenuSchema=(()=>{
   function validate(d){
     assert(d.schema===1 && d.currency==='VND' && validId(d.id));
     for(const k of ['brand','scope','channel','note']) assert(typeof d[k]==='string' && d[k].trim());
+    if(d.scopeLabel!==undefined)assert(typeof d.scopeLabel==='string'&&d.scopeLabel.trim());
     if(d.context!==undefined){
       assert(typeof d.context?.family==='string'&&validId(d.context.family));
       for(const k of ['period','tier'])assert(typeof d.context[k]==='string'&&d.context[k].trim());

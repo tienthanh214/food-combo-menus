@@ -1,0 +1,426 @@
+{
+  "schema": 1,
+  "id": "burger-king",
+  "brand": "Burger King",
+  "scope": "VN-public",
+  "channel": "web",
+  "scopeLabel": "Web Burger King · Chưa chọn chi nhánh",
+  "currency": "VND",
+  "version": "2026-12-28.1",
+  "observed": "2026-12-28",
+  "reviewBy": "2027-01-04",
+  "note": "Dùng giá hiển thị trước khi chọn chi nhánh. Nước ngọt bất kỳ chỉ so sánh theo một phần được chọn; chưa xác nhận dung tích. Combo Whopper có thể chọn Coca, Sprite hoặc Fanta. Các combo chưa kiểm tra tùy chọn chỉ hiện trong Bảng giá.",
+  "sources": {
+    "main": "https://www.burgerking.vn/menu/combo.html",
+    "burger": "https://www.burgerking.vn/menu/burger.html",
+    "side": "https://www.burgerking.vn/menu/mon-an-kem.html",
+    "drink": "https://www.burgerking.vn/menu/thuc-uong.html",
+    "combo": "https://www.burgerking.vn/menu/burger-bo-nuong-whopper/combo-whopper.html"
+  },
+  "items": {
+    "whopper": "Burger Whopper",
+    "jr": "Burger Whopper Jr.",
+    "double": "Burger Double Whopper",
+    "double_jr": "Burger Double Whopper Jr.",
+    "cheese": "Cheese Burger",
+    "tender_grill": "Burger Tender Grill",
+    "bbq_chicken": "Burger gà phô mai xốt BBQ",
+    "fish": "Burger cá",
+    "onion": "Burger bò hành tây chiên",
+    "cheese_ring": "Burger Cheese Ring",
+    "bacon_jr": "Burger bò nướng phô mai thịt xông khói",
+    "extreme_jr": "Burger bò tắm phô mai Jr.",
+    "ring_beef_jr": "Burger Cheese Ring Beef Jr.",
+    "double_extreme_jr": "Burger Double Extreme Cheese Whopper Jr.",
+    "double_bacon_jr": "Burger Double BBQ Bacon Cheese",
+    "extreme": "Burger Extreme Cheese Whopper",
+    "ring_beef": "Burger Cheese Ring Beef",
+    "bacon": "Burger Whopper BBQ Bacon & Cheese",
+    "double_extreme": "Burger Double Extreme Cheese Whopper",
+    "double_bacon": "Burger Double Whopper BBQ Bacon & Cheese",
+    "fries_s": "Khoai tây chiên S",
+    "fries": "Khoai tây chiên M",
+    "fries_l": "Khoai tây chiên L",
+    "cheesy_fries": "Khoai tây tắm phô mai",
+    "bacon_fries": "Khoai tây phô mai thịt xông khói",
+    "soda": "Nước ngọt bất kỳ (phần BK)"
+  },
+  "offers": [
+    {
+      "id": "whopper",
+      "name": "Burger Whopper",
+      "price": 134000,
+      "kind": "fixed",
+      "qty": {
+        "whopper": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "jr",
+      "name": "Burger Whopper Jr.",
+      "price": 64000,
+      "kind": "fixed",
+      "qty": {
+        "jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double",
+      "name": "Burger Double Whopper",
+      "price": 199000,
+      "kind": "fixed",
+      "qty": {
+        "double": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double_jr",
+      "name": "Burger Double Whopper Jr.",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "double_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese Burger",
+      "price": 54000,
+      "kind": "fixed",
+      "qty": {
+        "cheese": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "tender_grill",
+      "name": "Burger Tender Grill",
+      "price": 95000,
+      "kind": "fixed",
+      "qty": {
+        "tender_grill": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "bbq_chicken",
+      "name": "Burger gà phô mai xốt BBQ",
+      "price": 54000,
+      "kind": "fixed",
+      "qty": {
+        "bbq_chicken": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "fish",
+      "name": "Burger cá",
+      "price": 54000,
+      "kind": "fixed",
+      "qty": {
+        "fish": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "onion",
+      "name": "Burger bò hành tây chiên",
+      "price": 64000,
+      "kind": "fixed",
+      "qty": {
+        "onion": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "cheese_ring",
+      "name": "Burger Cheese Ring",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "cheese_ring": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "bacon_jr",
+      "name": "Burger bò nướng phô mai thịt xông khói",
+      "price": 74000,
+      "kind": "fixed",
+      "qty": {
+        "bacon_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "extreme_jr",
+      "name": "Burger bò tắm phô mai Jr.",
+      "price": 74000,
+      "kind": "fixed",
+      "qty": {
+        "extreme_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "ring_beef_jr",
+      "name": "Burger Cheese Ring Beef Jr.",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "ring_beef_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double_extreme_jr",
+      "name": "Burger Double Extreme Cheese Whopper Jr.",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "double_extreme_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double_bacon_jr",
+      "name": "Burger Double BBQ Bacon Cheese",
+      "price": 114000,
+      "kind": "fixed",
+      "qty": {
+        "double_bacon_jr": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "extreme",
+      "name": "Burger Extreme Cheese Whopper",
+      "price": 139000,
+      "kind": "fixed",
+      "qty": {
+        "extreme": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "ring_beef",
+      "name": "Burger Cheese Ring Beef",
+      "price": 139000,
+      "kind": "fixed",
+      "qty": {
+        "ring_beef": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "bacon",
+      "name": "Burger Whopper BBQ Bacon & Cheese",
+      "price": 159000,
+      "kind": "fixed",
+      "qty": {
+        "bacon": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double_extreme",
+      "name": "Burger Double Extreme Cheese Whopper",
+      "price": 229000,
+      "kind": "fixed",
+      "qty": {
+        "double_extreme": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "double_bacon",
+      "name": "Burger Double Whopper BBQ Bacon & Cheese",
+      "price": 239000,
+      "kind": "fixed",
+      "qty": {
+        "double_bacon": 1
+      },
+      "source": "burger"
+    },
+    {
+      "id": "fries_s",
+      "name": "Khoai tây chiên S",
+      "price": 19000,
+      "kind": "fixed",
+      "qty": {
+        "fries_s": 1
+      },
+      "source": "side"
+    },
+    {
+      "id": "fries",
+      "name": "Khoai tây chiên M",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "fries": 1
+      },
+      "source": "side"
+    },
+    {
+      "id": "fries_l",
+      "name": "Khoai tây chiên L",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "fries_l": 1
+      },
+      "source": "side"
+    },
+    {
+      "id": "cheesy_fries",
+      "name": "Khoai tây tắm phô mai",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "cheesy_fries": 1
+      },
+      "source": "side"
+    },
+    {
+      "id": "bacon_fries",
+      "name": "Khoai tây phô mai thịt xông khói",
+      "price": 55000,
+      "kind": "fixed",
+      "qty": {
+        "bacon_fries": 1
+      },
+      "source": "side"
+    },
+    {
+      "id": "soda",
+      "name": "Nước ngọt bất kỳ · Chọn Coca, Sprite hoặc Fanta",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "soda": 1
+      },
+      "source": "drink"
+    },
+    {
+      "id": "whopper_combo",
+      "name": "Combo Whopper · Khoai M và nước ngọt",
+      "price": 154000,
+      "kind": "fixed",
+      "qty": {
+        "whopper": 1,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "combo"
+    },
+    {
+      "id": "cheese_combo",
+      "name": "Combo Cheese Burger",
+      "price": 79000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "bbq_chicken_combo",
+      "name": "Combo burger gà phô mai xốt BBQ",
+      "price": 79000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "jr_combo",
+      "name": "Combo Whopper Jr.",
+      "price": 89000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "onion_combo",
+      "name": "Combo burger bò hành tây chiên",
+      "price": 89000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "extreme_jr_combo",
+      "name": "Combo Extreme Cheese Whopper Jr.",
+      "price": 99000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "double_jr_combo",
+      "name": "Combo Double Whopper Jr.",
+      "price": 119000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "extreme_combo",
+      "name": "Combo Extreme Cheesy Whopper",
+      "price": 159000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "bacon_combo",
+      "name": "Combo Whopper BBQ Bacon & Cheese",
+      "price": 184000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "double_combo",
+      "name": "Combo Double Whopper",
+      "price": 224000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "double_extreme_combo",
+      "name": "Combo Double Extreme Cheese Whopper",
+      "price": 244000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    },
+    {
+      "id": "double_bacon_combo",
+      "name": "Combo Double Whopper BBQ Bacon & Cheese",
+      "price": 249000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "main",
+      "condition": "Chưa chốt tùy chọn nước uống cho combo này."
+    }
+  ],
+  "example": {
+    "whopper": 1,
+    "fries": 1,
+    "soda": 1
+  }
+}

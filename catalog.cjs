@@ -27,7 +27,7 @@ function latest(dir=root){
 }
 function diff(old,d){
   const changes=[];
-  for(const key of ['brand','channel','scope','context','items','sources','note','example'])
+  for(const key of ['brand','channel','scope','scopeLabel','context','items','sources','note','example'])
     if(!isDeepStrictEqual(old?.[key],d[key])) changes.push({key,before:old?.[key],after:d[key]});
   const prior=new Map(old?.offers.map(o=>[o.id,o]));
   for(const o of d.offers){
