@@ -1,0 +1,820 @@
+{
+  "schema": 1,
+  "id": "popeyes",
+  "brand": "Popeyes",
+  "scope": "VN-public",
+  "channel": "delivery",
+  "currency": "VND",
+  "version": "2026-12-27.1",
+  "observed": "2026-12-27",
+  "reviewBy": "2027-01-03",
+  "note": "Giá giao hàng trên web trước khi chọn địa chỉ. Nước ngọt bất kỳ tính theo giá thấp nhất của Coca Cola, Fanta, Sprite và Coke Zero cỡ thường. Combo không đảm bảo nhãn hiệu. Mì Ý và popcorn chưa rõ loại giữ riêng. Không tính khuyến mãi hoặc phí giao hàng.",
+  "sources": {
+    "main": "https://popeyes.vn/product",
+    "p1103": "https://popeyes.vn/product?slug=3+BIC-1103",
+    "p1104": "https://popeyes.vn/product?slug=6+BIC-1104",
+    "p1105": "https://popeyes.vn/product?slug=9+BIC-1105",
+    "p7371": "https://popeyes.vn/product?slug=CB+BIC+1PCS-7371",
+    "p7370": "https://popeyes.vn/product?slug=CB+BIC+2PCS-7370",
+    "p7374": "https://popeyes.vn/product?slug=CB+TENDER+3PCS-7374",
+    "p7375": "https://popeyes.vn/product?slug=CB+TENDER+5PCS-7375",
+    "p7372": "https://popeyes.vn/product?slug=CB+SPA+S1-7372",
+    "p7373": "https://popeyes.vn/product?slug=CB+SPA+S2-7373",
+    "p8338": "https://popeyes.vn/product?slug=CB+RICE+MEAL+ADDON-8338",
+    "p8068": "https://popeyes.vn/product?slug=CB+BURGER+A-8068",
+    "p8069": "https://popeyes.vn/product?slug=CB+BURGER+B-8069",
+    "p7376": "https://popeyes.vn/product?slug=CB+FAMILY+A-7376",
+    "p7377": "https://popeyes.vn/product?slug=CB+FAMILY+B-7377",
+    "p8070": "https://popeyes.vn/product?slug=CB+FAMILY+C-8070",
+    "p7383": "https://popeyes.vn/product?slug=CB+GTNM+D1-7383",
+    "p7385": "https://popeyes.vn/product?slug=CB+GTNM+D2+DL-7385",
+    "p397": "https://popeyes.vn/product?slug=CB+TENDER+BIG+SAUCE-397",
+    "p399": "https://popeyes.vn/product?slug=CB+COUPLE+BIG+SAUCE+185K-399"
+  },
+  "items": {
+    "chicken": "Gà giòn (miếng)",
+    "tender": "Gà không xương (miếng)",
+    "fish": "Gà tắm nước mắm (miếng)",
+    "fries": "Khoai tây chiên nhỏ",
+    "soda": "Nước ngọt bất kỳ",
+    "burger": "Burger gà phi lê",
+    "shrimp": "Burger tôm",
+    "pasta": "Mì Ý trong combo",
+    "pop": "Popcorn trong combo",
+    "salad": "Salad xốt chanh dây",
+    "slaw": "Bắp cải trộn vừa",
+    "drink": "Nước uống trong combo",
+    "bbq": "Xốt BBQ vừa",
+    "sauce": "Xốt nước mắm vừa",
+    "item1042": "Dasani",
+    "item2016": "Coca Cola",
+    "item2017": "Sprite",
+    "item2018": "Fanta",
+    "item3327": "Coke Zero",
+    "item8080": "Coca Cola lớn",
+    "item8121": "Sprite lớn",
+    "item8122": "Fanta lớn",
+    "item8123": "Coke Zero lớn",
+    "item1048": "Khoai tây chiên vừa",
+    "item1049": "Khoai tây chiên lớn",
+    "item1047": "Bắp cải trộn lớn",
+    "item1053": "Cơm trắng",
+    "item7635": "3 thanh phô mai que",
+    "item5930": "2 miếng snack cá",
+    "item2955": "Donut tôm",
+    "item7459": "Gà popcorn xốt BBQ lớn",
+    "item7460": "Gà popcorn xốt phô mai lớn",
+    "item7461": "Gà popcorn lớn",
+    "item3843": "Popcorn Original",
+    "item3845": "Popcorn BBQ",
+    "item3847": "Popcorn phô mai",
+    "item393": "Xốt nước mắm lớn",
+    "item396": "Xốt BBQ lớn",
+    "item8432": "Mì Ý phô mai lớn",
+    "item7922": "Mì Ý phô mai gà viên",
+    "item7923": "Mì Ý phô mai gà không xương",
+    "item7924": "Mì Ý phô mai donut tôm",
+    "item3280": "Mì Ý phô mai",
+    "item6402": "Cơm BBQ gà không xương",
+    "item6403": "Cơm BBQ gà viên",
+    "item6404": "Cơm BBQ gà giòn không cay",
+    "item6405": "Cơm gà tắm nước mắm",
+    "item6406": "Cơm BBQ gà giòn cay",
+    "item8429": "Mì Ý phô mai gà viên lớn",
+    "item8430": "Mì Ý phô mai gà không xương lớn",
+    "item8431": "Mì Ý phô mai donut tôm lớn"
+  },
+  "offers": [
+    {
+      "id": "p1102",
+      "name": "1 miếng gà giòn",
+      "price": 38000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1103",
+      "name": "3 miếng gà giòn",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 3
+      },
+      "source": "p1103"
+    },
+    {
+      "id": "p1104",
+      "name": "6 miếng gà giòn",
+      "price": 215000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 6
+      },
+      "source": "p1104"
+    },
+    {
+      "id": "p1105",
+      "name": "9 miếng gà giòn",
+      "price": 319000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 9
+      },
+      "source": "p1105"
+    },
+    {
+      "id": "p1107",
+      "name": "3 miếng gà không xương",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 3
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1108",
+      "name": "5 miếng gà không xương",
+      "price": 85000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 5
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1106",
+      "name": "Gà tắm nước mắm (miếng)",
+      "price": 47000,
+      "kind": "fixed",
+      "qty": {
+        "fish": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p4530",
+      "name": "Khoai tây chiên nhỏ",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "fries": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p5081",
+      "name": "Burger gà phi lê",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "burger": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1459",
+      "name": "Burger tôm",
+      "price": 52000,
+      "kind": "fixed",
+      "qty": {
+        "shrimp": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p4470",
+      "name": "Salad xốt chanh dây",
+      "price": 19000,
+      "kind": "fixed",
+      "qty": {
+        "salad": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1046",
+      "name": "Bắp cải trộn vừa",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "slaw": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p357",
+      "name": "Xốt nước mắm vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "sauce": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p395",
+      "name": "Xốt BBQ vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "bbq": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1042",
+      "name": "Dasani",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "item1042": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p2016",
+      "name": "Coca Cola",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "item2016": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p2017",
+      "name": "Sprite",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "item2017": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p2018",
+      "name": "Fanta",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "item2018": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p3327",
+      "name": "Coke Zero",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "item3327": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8080",
+      "name": "Coca Cola lớn",
+      "price": 22000,
+      "kind": "fixed",
+      "qty": {
+        "item8080": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8121",
+      "name": "Sprite lớn",
+      "price": 22000,
+      "kind": "fixed",
+      "qty": {
+        "item8121": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8122",
+      "name": "Fanta lớn",
+      "price": 22000,
+      "kind": "fixed",
+      "qty": {
+        "item8122": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8123",
+      "name": "Coke Zero lớn",
+      "price": 22000,
+      "kind": "fixed",
+      "qty": {
+        "item8123": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1048",
+      "name": "Khoai tây chiên vừa",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "item1048": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1049",
+      "name": "Khoai tây chiên lớn",
+      "price": 43000,
+      "kind": "fixed",
+      "qty": {
+        "item1049": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1047",
+      "name": "Bắp cải trộn lớn",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "item1047": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p1053",
+      "name": "Cơm trắng",
+      "price": 10000,
+      "kind": "fixed",
+      "qty": {
+        "item1053": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7635",
+      "name": "3 thanh phô mai que",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "item7635": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p5930",
+      "name": "2 miếng snack cá",
+      "price": 19000,
+      "kind": "fixed",
+      "qty": {
+        "item5930": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p2955",
+      "name": "Donut tôm",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "item2955": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7459",
+      "name": "Gà popcorn xốt BBQ lớn",
+      "price": 33000,
+      "kind": "fixed",
+      "qty": {
+        "item7459": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7460",
+      "name": "Gà popcorn xốt phô mai lớn",
+      "price": 33000,
+      "kind": "fixed",
+      "qty": {
+        "item7460": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7461",
+      "name": "Gà popcorn lớn",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "item7461": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p3843",
+      "name": "Popcorn Original",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "item3843": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p3845",
+      "name": "Popcorn BBQ",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "item3845": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p3847",
+      "name": "Popcorn phô mai",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "item3847": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p393",
+      "name": "Xốt nước mắm lớn",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "item393": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p396",
+      "name": "Xốt BBQ lớn",
+      "price": 99000,
+      "kind": "fixed",
+      "qty": {
+        "item396": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8432",
+      "name": "Mì Ý phô mai lớn",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "item8432": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7922",
+      "name": "Mì Ý phô mai gà viên",
+      "price": 55000,
+      "kind": "fixed",
+      "qty": {
+        "item7922": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7923",
+      "name": "Mì Ý phô mai gà không xương",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "item7923": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7924",
+      "name": "Mì Ý phô mai donut tôm",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "item7924": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p3280",
+      "name": "Mì Ý phô mai",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "item3280": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p6402",
+      "name": "Cơm BBQ gà không xương",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "item6402": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p6403",
+      "name": "Cơm BBQ gà viên",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "item6403": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p6404",
+      "name": "Cơm BBQ gà giòn không cay",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "item6404": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p6405",
+      "name": "Cơm gà tắm nước mắm",
+      "price": 52000,
+      "kind": "fixed",
+      "qty": {
+        "item6405": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p6406",
+      "name": "Cơm BBQ gà giòn cay",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "item6406": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8429",
+      "name": "Mì Ý phô mai gà viên lớn",
+      "price": 67000,
+      "kind": "fixed",
+      "qty": {
+        "item8429": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8430",
+      "name": "Mì Ý phô mai gà không xương lớn",
+      "price": 81000,
+      "kind": "fixed",
+      "qty": {
+        "item8430": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p8431",
+      "name": "Mì Ý phô mai donut tôm lớn",
+      "price": 81000,
+      "kind": "fixed",
+      "qty": {
+        "item8431": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "psoda",
+      "name": "Nước ngọt bất kỳ (chọn Coca Cola)",
+      "price": 17000,
+      "kind": "fixed",
+      "qty": {
+        "soda": 1
+      },
+      "source": "main"
+    },
+    {
+      "id": "p7371",
+      "name": "Combo gà giòn 1 miếng",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 1,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p7371"
+    },
+    {
+      "id": "p7370",
+      "name": "Combo gà giòn 2 miếng",
+      "price": 95000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 2,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p7370"
+    },
+    {
+      "id": "p7374",
+      "name": "Combo gà không xương 3 miếng",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 3,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p7374"
+    },
+    {
+      "id": "p7375",
+      "name": "Combo gà không xương 5 miếng",
+      "price": 95000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 5,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p7375"
+    },
+    {
+      "id": "p7372",
+      "name": "Combo Mì Ý 1",
+      "price": 82000,
+      "kind": "fixed",
+      "qty": {
+        "pasta": 1,
+        "chicken": 1,
+        "soda": 1
+      },
+      "source": "p7372"
+    },
+    {
+      "id": "p7373",
+      "name": "Combo Mì Ý 2",
+      "price": 145000,
+      "kind": "fixed",
+      "qty": {
+        "pasta": 2,
+        "chicken": 1,
+        "fries": 1,
+        "soda": 2
+      },
+      "source": "p7373"
+    },
+    {
+      "id": "p8338",
+      "name": "Combo Cơm Gà",
+      "price": 69000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "p8338"
+    },
+    {
+      "id": "p8068",
+      "name": "Combo Burger A",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "burger": 1,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p8068"
+    },
+    {
+      "id": "p8069",
+      "name": "Combo Burger B",
+      "price": 95000,
+      "kind": "fixed",
+      "qty": {
+        "shrimp": 1,
+        "chicken": 1,
+        "soda": 1
+      },
+      "source": "p8069"
+    },
+    {
+      "id": "p7376",
+      "name": "Combo Family A",
+      "price": 209000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 3,
+        "pasta": 1,
+        "pop": 1,
+        "fries": 1,
+        "soda": 3
+      },
+      "source": "p7376"
+    },
+    {
+      "id": "p7377",
+      "name": "Combo Family B",
+      "price": 279000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 5,
+        "tender": 3,
+        "salad": 1,
+        "fries": 1,
+        "drink": 3
+      },
+      "source": "p7377"
+    },
+    {
+      "id": "p8070",
+      "name": "Combo Family C",
+      "price": 369000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 6,
+        "pasta": 2,
+        "slaw": 1,
+        "fries": 1,
+        "soda": 4
+      },
+      "source": "p8070"
+    },
+    {
+      "id": "p7383",
+      "name": "Combo gà tắm nước mắm 1",
+      "price": 110000,
+      "kind": "fixed",
+      "qty": {
+        "fish": 2,
+        "fries": 1,
+        "soda": 1
+      },
+      "source": "p7383"
+    },
+    {
+      "id": "p7385",
+      "name": "Combo gà tắm nước mắm 2",
+      "price": 185000,
+      "kind": "fixed",
+      "qty": {
+        "fish": 2,
+        "tender": 2,
+        "burger": 1,
+        "fries": 1,
+        "soda": 2
+      },
+      "source": "p7385"
+    },
+    {
+      "id": "p397",
+      "name": "Combo Tender Big Sauce · Xốt nước mắm",
+      "price": 98000,
+      "kind": "fixed",
+      "qty": {
+        "tender": 3,
+        "fries": 1,
+        "soda": 1,
+        "sauce": 1
+      },
+      "source": "p397",
+      "variants": [
+        {
+          "name": "Combo Tender Big Sauce · Xốt BBQ",
+          "price": 98000,
+          "qty": {
+            "tender": 3,
+            "fries": 1,
+            "soda": 1,
+            "bbq": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "p399",
+      "name": "Combo Couple Big Sauce",
+      "price": 185000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "p399"
+    }
+  ],
+  "example": {
+    "chicken": 2,
+    "fries": 1,
+    "soda": 1
+  }
+}

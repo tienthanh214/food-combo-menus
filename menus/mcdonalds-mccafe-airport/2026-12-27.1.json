@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "id": "mcdonalds-mccafe-airport",
+  "version": "2026-12-27.1",
+  "observed": "2026-12-27",
+  "reviewBy": "2027-01-03",
+  "currency": "VND",
+  "brand": "McDonald’s",
+  "scope": "VN-airport",
+  "channel": "dine-in",
+  "context": {
+    "family": "mcdonalds",
+    "period": "McCafé",
+    "tier": "Tân Sơn Nhất"
+  },
+  "note": "Giá công bố cho McCafé · Tân Sơn Nhất. Chỉ tính món lẻ và gói có định lượng rõ. Combo chưa đủ thông tin chỉ hiện trong bảng giá.",
+  "sources": {
+    "main": "https://mcdonalds.vn/mccafe/thuc-uong-nong",
+    "stores": "https://mcdonalds.vn/cua-hang.html",
+    "mccafe_thuc_uong_nong": "https://mcdonalds.vn/mccafe/thuc-uong-nong",
+    "mccafe_thuc_uong_da": "https://mcdonalds.vn/mccafe/thuc-uong-da",
+    "mccafe_sua_chua_trai_cay": "https://mcdonalds.vn/mccafe/sua-chua-trai-cay",
+    "mccafe_banh_trang_mieng": "https://mcdonalds.vn/mccafe/banh-trang-mieng",
+    "mccafe_thuc_uong_tra": "https://mcdonalds.vn/mccafe/thuc-uong-tra",
+    "mccafe_thuc_uong_da_xay": "https://mcdonalds.vn/mccafe/thuc-uong-da-xay"
+  },
+  "items": {
+    "mc_americano": "Americano",
+    "mc_cappucino": "Cappucino",
+    "mc_matcha_latte_nong": "Matcha Latte Nóng",
+    "mc_so_co_la_nong": "Sô cô la nóng",
+    "mc_latte_nong": "Latte nóng",
+    "mc_ca_phe_mocha": "Cà phê Mocha",
+    "mc_ca_phe_sua_da_viet_nam": "Cà phê sữa đá Việt Nam",
+    "mc_ca_phe_americano_da": "Cà phê Americano đá",
+    "mc_ca_phe_latte_da": "Cà phê Latte đá",
+    "mc_ca_phe_den_da_viet_nam": "Cà phê đen đá Việt Nam",
+    "mc_tra_dao": "Trà Đào",
+    "mc_tac_muoi_mo_ngam_hat_chia": "Tắc muối mơ ngâm hạt chia",
+    "mc_matcha_latte_da": "Matcha Latte đá",
+    "mc_sua_chua_dau": "Sữa chua Dâu",
+    "mc_sua_chua_kiwi": "Sữa chua Kiwi",
+    "mc_sua_chua_dua_vang": "Sữa chua Dứa vàng",
+    "mc_banh_tiramisu": "Bánh Tiramisu",
+    "mc_banh_pho_mai_nuong": "Bánh Phô mai nướng",
+    "mc_banh_nuong_vi_chuoi": "Bánh nướng vị Chuối",
+    "mc_banh_brownie_so_co_la": "Bánh Brownie Sô-cô-la",
+    "macaron": "Bánh Macaron Dừa (cái)",
+    "mc_banh_quy_socola": "Bánh Quy Sôcôla",
+    "mc_banh_sung_trau": "Bánh Sừng Trâu",
+    "mc_tra_xanh_da_xay": "Trà xanh đá xay",
+    "mc_caramen_da_xay": "Caramen đá xay",
+    "mc_mocha_da_xay": "Mocha Đá Xay",
+    "mc_latte_da_xay": "Latte Đá Xay",
+    "mc_so_co_la_da_xay": "Sô cô la đá xay"
+  },
+  "offers": [
+    {
+      "id": "mc_americano",
+      "name": "Americano",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_americano": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_cappucino",
+      "name": "Cappucino",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_cappucino": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_matcha_latte_nong",
+      "name": "Matcha Latte Nóng",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "mc_matcha_latte_nong": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_so_co_la_nong",
+      "name": "Sô cô la nóng",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_so_co_la_nong": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_latte_nong",
+      "name": "Latte nóng",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_latte_nong": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_ca_phe_mocha",
+      "name": "Cà phê Mocha",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "mc_ca_phe_mocha": 1
+      },
+      "source": "mccafe_thuc_uong_nong"
+    },
+    {
+      "id": "mc_ca_phe_sua_da_viet_nam",
+      "name": "Cà phê sữa đá Việt Nam",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_ca_phe_sua_da_viet_nam": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_ca_phe_americano_da",
+      "name": "Cà phê Americano đá",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_ca_phe_americano_da": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_ca_phe_latte_da",
+      "name": "Cà phê Latte đá",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "mc_ca_phe_latte_da": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_ca_phe_den_da_viet_nam",
+      "name": "Cà phê đen đá Việt Nam",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_ca_phe_den_da_viet_nam": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_tra_dao",
+      "name": "Trà Đào",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_tra_dao": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_tac_muoi_mo_ngam_hat_chia",
+      "name": "Tắc muối mơ ngâm hạt chia",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "mc_tac_muoi_mo_ngam_hat_chia": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_matcha_latte_da",
+      "name": "Matcha Latte đá",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_matcha_latte_da": 1
+      },
+      "source": "mccafe_thuc_uong_da"
+    },
+    {
+      "id": "mc_sua_chua_dau",
+      "name": "Sữa chua Dâu",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sua_chua_dau": 1
+      },
+      "source": "mccafe_sua_chua_trai_cay"
+    },
+    {
+      "id": "mc_sua_chua_kiwi",
+      "name": "Sữa chua Kiwi",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sua_chua_kiwi": 1
+      },
+      "source": "mccafe_sua_chua_trai_cay"
+    },
+    {
+      "id": "mc_sua_chua_dua_vang",
+      "name": "Sữa chua Dứa vàng",
+      "price": 65000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sua_chua_dua_vang": 1
+      },
+      "source": "mccafe_sua_chua_trai_cay"
+    },
+    {
+      "id": "mc_banh_tiramisu",
+      "name": "Bánh Tiramisu",
+      "price": 55000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_tiramisu": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_pho_mai_nuong",
+      "name": "Bánh Phô mai nướng",
+      "price": 37000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_pho_mai_nuong": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_nuong_vi_chuoi",
+      "name": "Bánh nướng vị Chuối",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_nuong_vi_chuoi": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_brownie_so_co_la",
+      "name": "Bánh Brownie Sô-cô-la",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_brownie_so_co_la": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_macaron_dua_2_cai",
+      "name": "Bánh Macaron Dừa 2 cái",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "macaron": 2
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_macaron_dua_1_cai",
+      "name": "Bánh Macaron Dừa 1 cái",
+      "price": 15000,
+      "kind": "fixed",
+      "qty": {
+        "macaron": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_quy_socola",
+      "name": "Bánh Quy Sôcôla",
+      "price": 29000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_quy_socola": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_banh_sung_trau",
+      "name": "Bánh Sừng Trâu",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_sung_trau": 1
+      },
+      "source": "mccafe_banh_trang_mieng"
+    },
+    {
+      "id": "mc_tra_xanh_da_xay",
+      "name": "Trà xanh đá xay",
+      "price": 89000,
+      "kind": "fixed",
+      "qty": {
+        "mc_tra_xanh_da_xay": 1
+      },
+      "source": "mccafe_thuc_uong_tra"
+    },
+    {
+      "id": "mc_caramen_da_xay",
+      "name": "Caramen đá xay",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_caramen_da_xay": 1
+      },
+      "source": "mccafe_thuc_uong_da_xay"
+    },
+    {
+      "id": "mc_mocha_da_xay",
+      "name": "Mocha Đá Xay",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_mocha_da_xay": 1
+      },
+      "source": "mccafe_thuc_uong_da_xay"
+    },
+    {
+      "id": "mc_latte_da_xay",
+      "name": "Latte Đá Xay",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_latte_da_xay": 1
+      },
+      "source": "mccafe_thuc_uong_da_xay"
+    },
+    {
+      "id": "mc_so_co_la_da_xay",
+      "name": "Sô cô la đá xay",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_so_co_la_da_xay": 1
+      },
+      "source": "mccafe_thuc_uong_da_xay"
+    }
+  ],
+  "example": {
+    "mc_americano": 1
+  }
+}

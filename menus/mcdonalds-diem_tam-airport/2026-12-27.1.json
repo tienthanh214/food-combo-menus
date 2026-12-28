@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "id": "mcdonalds-diem_tam-airport",
+  "version": "2026-12-27.1",
+  "observed": "2026-12-27",
+  "reviewBy": "2027-01-03",
+  "currency": "VND",
+  "brand": "McDonald’s",
+  "scope": "VN-airport",
+  "channel": "dine-in",
+  "context": {
+    "family": "mcdonalds",
+    "period": "Điểm tâm",
+    "tier": "Tân Sơn Nhất"
+  },
+  "note": "Giá công bố cho Điểm tâm · Tân Sơn Nhất. Chỉ tính món lẻ và gói có định lượng rõ. Combo chưa đủ thông tin chỉ hiện trong bảng giá.",
+  "sources": {
+    "main": "https://mcdonalds.vn/thuc-don/diem-tam/banh-muffin",
+    "stores": "https://mcdonalds.vn/cua-hang.html",
+    "diem_tam_banh_muffin": "https://mcdonalds.vn/thuc-don/diem-tam/banh-muffin",
+    "diem_tam_nuoc_uong": "https://mcdonalds.vn/thuc-don/diem-tam/nuoc-uong",
+    "diem_tam_trang_mieng": "https://mcdonalds.vn/thuc-don/diem-tam/trang-mieng",
+    "diem_tam_phan_an_tre_em": "https://mcdonalds.vn/thuc-don/diem-tam/phan-an-tre-em",
+    "diem_tam_mon_an_nhe": "https://mcdonalds.vn/thuc-don/diem-tam/mon-an-nhe"
+  },
+  "items": {
+    "mc_muffin_xuc_xich_pho_mai_dac_biet": "Muffin xúc xích, phô-mai đặc biệt",
+    "mc_muffin_ga": "Muffin Gà",
+    "mc_muffin_op_la_pho_mai": "Muffin ốp-la, phô-mai",
+    "mc_sua_tuoi": "Sữa tươi",
+    "mc_fanta": "Fanta",
+    "mc_nuoc_suoi": "Nước suối",
+    "mc_sprite": "Sprite",
+    "mc_coca_cola_150_kcal": "Coca-Cola",
+    "mc_milo_110_kcal": "Milo",
+    "mc_kem_oc_que": "Kem ốc quế",
+    "mc_kem_mcsundae_xot_socola": "Kem McSundae xốt Sôcôla",
+    "mc_kem_mcsundae_xot_dau": "Kem McSundae xốt Dâu",
+    "mc_kem_xay_banh_oreo": "Kem Xay Bánh Oreo",
+    "mc_kem_xay_banh_oreo_tra_xanh": "Kem Xay Bánh Oreo Trà Xanh",
+    "mc_banh_khoai_tay": "Bánh Khoai Tây",
+    "mc_bap_tach_hat_size_lon": "Bắp tách hạt - size lớn"
+  },
+  "offers": [
+    {
+      "id": "mc_muffin_xuc_xich_pho_mai_dac_biet",
+      "name": "Muffin xúc xích, phô-mai đặc biệt",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_muffin_xuc_xich_pho_mai_dac_biet": 1
+      },
+      "source": "diem_tam_banh_muffin"
+    },
+    {
+      "id": "mc_muffin_ga",
+      "name": "Muffin Gà",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_muffin_ga": 1
+      },
+      "source": "diem_tam_banh_muffin"
+    },
+    {
+      "id": "mc_muffin_op_la_pho_mai",
+      "name": "Muffin ốp-la, phô-mai",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_muffin_op_la_pho_mai": 1
+      },
+      "source": "diem_tam_banh_muffin"
+    },
+    {
+      "id": "mc_sua_tuoi",
+      "name": "Sữa tươi",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sua_tuoi": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_fanta",
+      "name": "Fanta®",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_fanta": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_nuoc_suoi",
+      "name": "Nước suối",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_nuoc_suoi": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_sprite",
+      "name": "Sprite®",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sprite": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_coca_cola_150_kcal",
+      "name": "Coca-Cola® - 150 Kcal",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_coca_cola_150_kcal": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_milo_110_kcal",
+      "name": "Milo™ - 110 Kcal",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_milo_110_kcal": 1
+      },
+      "source": "diem_tam_nuoc_uong"
+    },
+    {
+      "id": "mc_kem_oc_que",
+      "name": "Kem ốc quế",
+      "price": 15000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_oc_que": 1
+      },
+      "source": "diem_tam_trang_mieng"
+    },
+    {
+      "id": "mc_kem_mcsundae_xot_socola",
+      "name": "Kem McSundae™ xốt Sôcôla",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_mcsundae_xot_socola": 1
+      },
+      "source": "diem_tam_trang_mieng"
+    },
+    {
+      "id": "mc_kem_mcsundae_xot_dau",
+      "name": "Kem McSundae™ xốt Dâu",
+      "price": 36000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_mcsundae_xot_dau": 1
+      },
+      "source": "diem_tam_trang_mieng"
+    },
+    {
+      "id": "mc_kem_xay_banh_oreo",
+      "name": "Kem Xay Bánh Oreo™",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_xay_banh_oreo": 1
+      },
+      "source": "diem_tam_trang_mieng"
+    },
+    {
+      "id": "mc_kem_xay_banh_oreo_tra_xanh",
+      "name": "Kem Xay Bánh Oreo™ Trà Xanh",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_xay_banh_oreo_tra_xanh": 1
+      },
+      "source": "diem_tam_trang_mieng"
+    },
+    {
+      "id": "mc_happy_meal_muffin_ga",
+      "name": "Happy Meal Muffin Gà",
+      "price": 89000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "diem_tam_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_4_ga_vien_vui_ve",
+      "name": "Happy Meal 4 Gà Viên Vui Vẻ",
+      "price": 89000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "diem_tam_phan_an_tre_em"
+    },
+    {
+      "id": "mc_banh_khoai_tay",
+      "name": "Bánh Khoai Tây",
+      "price": 25000,
+      "kind": "fixed",
+      "qty": {
+        "mc_banh_khoai_tay": 1
+      },
+      "source": "diem_tam_mon_an_nhe"
+    },
+    {
+      "id": "mc_bap_tach_hat_size_lon",
+      "name": "Bắp tách hạt - size lớn",
+      "price": 40000,
+      "kind": "fixed",
+      "qty": {
+        "mc_bap_tach_hat_size_lon": 1
+      },
+      "source": "diem_tam_mon_an_nhe"
+    }
+  ],
+  "example": {
+    "mc_muffin_ga": 1
+  }
+}

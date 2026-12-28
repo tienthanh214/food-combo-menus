@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "id": "mcdonalds-delivery",
+  "version": "2026-12-27.1",
+  "observed": "2026-12-27",
+  "reviewBy": "2027-01-03",
+  "currency": "VND",
+  "brand": "McDonald’s",
+  "scope": "VN-delivery",
+  "channel": "delivery",
+  "context": {
+    "family": "mcdonalds",
+    "period": "Menu chính",
+    "tier": "Giao hàng"
+  },
+  "note": "Giá công bố cho Menu chính · Giao hàng. Chỉ tính món lẻ và gói có định lượng rõ. Combo chưa đủ thông tin chỉ hiện trong bảng giá.",
+  "sources": {
+    "main": "https://mcdonalds.vn/thuc-don/chinh/banh-burger",
+    "stores": "https://mcdonalds.vn/cua-hang.html",
+    "chinh_banh_burger": "https://mcdonalds.vn/thuc-don/chinh/banh-burger",
+    "chinh_ga_ran": "https://mcdonalds.vn/thuc-don/chinh/ga-ran",
+    "chinh_thuc_uong": "https://mcdonalds.vn/thuc-don/chinh/thuc-uong",
+    "chinh_trang_mieng": "https://mcdonalds.vn/thuc-don/chinh/trang-mieng",
+    "chinh_phan_an_tre_em": "https://mcdonalds.vn/thuc-don/chinh/phan-an-tre-em",
+    "chinh_mon_an_nhe": "https://mcdonalds.vn/thuc-don/chinh/mon-an-nhe",
+    "chinh_combo_tu_39k": "https://mcdonalds.vn/thuc-don/chinh/combo-tu-39k",
+    "chinh_combo": "https://mcdonalds.vn/thuc-don/chinh/combo"
+  },
+  "items": {
+    "mc_burger_bo_pho_mai_dac_biet": "Burger Bò phô mai đặc biệt",
+    "mc_burger_2_lop_bo_pho_mai": "Burger 2 lớp bò, phô-mai",
+    "mc_burger_bo_mieng_lon_pho_mai": "Burger Bò miếng lớn phô-mai",
+    "mc_burger_big_mac": "Burger Big Mac",
+    "mc_burger_bo_hoang_gia_dac_biet": "Burger Bò Hoàng Gia Đặc Biệt",
+    "mc_burger_ga_pho_mai_dac_biet": "Burger Gà phô-mai đặc biệt",
+    "mc_burger_ga_nho_mayo": "Burger Gà Nhỏ Mayo",
+    "mc_burger_ga_thuong_hang_gion_cay": "Burger Gà Thượng Hạng Giòn Cay",
+    "mc_burger_phi_le_ca_pho_mai": "Burger Phi lê Cá phô mai",
+    "mc_burger_xuc_xich": "Burger Xúc Xích",
+    "wings": "Cánh gà McWings (miếng)",
+    "nuggets": "Gà viên Vui Vẻ (miếng)",
+    "chicken": "Gà rán (miếng)",
+    "mc_sua_tuoi": "Sữa tươi",
+    "mc_fanta": "Fanta",
+    "mc_nuoc_suoi": "Nước suối",
+    "mc_sprite": "Sprite",
+    "mc_coca_cola_150_kcal": "Coca-Cola",
+    "mc_milo_110_kcal": "Milo",
+    "mc_kem_mcsundae_xot_socola": "Kem McSundae xốt Sôcôla",
+    "mc_kem_mcsundae_xot_dau": "Kem McSundae xốt Dâu",
+    "mc_kem_xay_banh_oreo": "Kem Xay Bánh Oreo",
+    "mc_kem_xay_banh_oreo_tra_xanh": "Kem Xay Bánh Oreo Trà Xanh",
+    "mc_khoai_tay_chien_size_nho": "Khoai Tây Chiên (size nhỏ)",
+    "mc_burger_bo_truyen_thong": "Burger bò truyền thống",
+    "mc_burger_bo_pho_mai_323_kcal": "Burger bò phô-mai",
+    "mc_khoai_tay_chien_size_vua": "Khoai Tây Chiên (size vừa)",
+    "mc_khoai_tay_chien_size_lon": "Khoai Tây Chiên (size lớn)",
+    "mc_salad_lac": "Salad lắc",
+    "mc_bap_tach_hat_size_lon": "Bắp tách hạt - size lớn"
+  },
+  "offers": [
+    {
+      "id": "mc_burger_bo_pho_mai_dac_biet",
+      "name": "Burger Bò phô mai đặc biệt",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_bo_pho_mai_dac_biet": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_2_lop_bo_pho_mai",
+      "name": "Burger 2 lớp bò, phô-mai",
+      "price": 69000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_2_lop_bo_pho_mai": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_bo_mieng_lon_pho_mai",
+      "name": "Burger Bò miếng lớn phô-mai",
+      "price": 84000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_bo_mieng_lon_pho_mai": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_big_mac",
+      "name": "Burger Big Mac",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_big_mac": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_bo_hoang_gia_dac_biet",
+      "name": "Burger Bò Hoàng Gia Đặc Biệt",
+      "price": 94000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_bo_hoang_gia_dac_biet": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_ga_pho_mai_dac_biet",
+      "name": "Burger Gà phô-mai đặc biệt",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_ga_pho_mai_dac_biet": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_ga_nho_mayo",
+      "name": "Burger Gà Nhỏ Mayo",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_ga_nho_mayo": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_ga_thuong_hang_gion_cay",
+      "name": "Burger Gà Thượng Hạng Giòn Cay",
+      "price": 92000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_ga_thuong_hang_gion_cay": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_phi_le_ca_pho_mai",
+      "name": "Burger Phi lê Cá phô mai",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_phi_le_ca_pho_mai": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_burger_xuc_xich",
+      "name": "Burger Xúc Xích",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_xuc_xich": 1
+      },
+      "source": "chinh_banh_burger"
+    },
+    {
+      "id": "mc_6_mieng_canh_ga_mcwings",
+      "name": "6 Miếng Cánh Gà McWings™",
+      "price": 135000,
+      "kind": "fixed",
+      "qty": {
+        "wings": 6
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_10_mieng_canh_ga_mcwings",
+      "name": "10 Miếng Cánh Gà McWings™",
+      "price": 191000,
+      "kind": "fixed",
+      "qty": {
+        "wings": 10
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_6_mieng_ga_vien_vui_ve",
+      "name": "6 miếng Gà Viên Vui Vẻ",
+      "price": 59000,
+      "kind": "fixed",
+      "qty": {
+        "nuggets": 6
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_9_mieng_ga_vien_vui_ve",
+      "name": "9 miếng Gà Viên Vui Vẻ",
+      "price": 79000,
+      "kind": "fixed",
+      "qty": {
+        "nuggets": 9
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_3_mieng_canh_ga_mcwings",
+      "name": "3 miếng Cánh Gà McWings™",
+      "price": 75000,
+      "kind": "fixed",
+      "qty": {
+        "wings": 3
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_3_mieng_ga_ran",
+      "name": "3 miếng gà rán",
+      "price": 109000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 3
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_1_mieng_ga_ran_183_kcal",
+      "name": "1 miếng gà rán - 183 Kcal",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "chicken": 1
+      },
+      "source": "chinh_ga_ran"
+    },
+    {
+      "id": "mc_sua_tuoi",
+      "name": "Sữa tươi",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sua_tuoi": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_fanta",
+      "name": "Fanta®",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_fanta": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_nuoc_suoi",
+      "name": "Nước suối",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_nuoc_suoi": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_sprite",
+      "name": "Sprite®",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_sprite": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_coca_cola_150_kcal",
+      "name": "Coca-Cola® - 150 Kcal",
+      "price": 21000,
+      "kind": "fixed",
+      "qty": {
+        "mc_coca_cola_150_kcal": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_milo_110_kcal",
+      "name": "Milo™ - 110 Kcal",
+      "price": 26000,
+      "kind": "fixed",
+      "qty": {
+        "mc_milo_110_kcal": 1
+      },
+      "source": "chinh_thuc_uong"
+    },
+    {
+      "id": "mc_kem_mcsundae_xot_socola",
+      "name": "Kem McSundae™ xốt Sôcôla",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_mcsundae_xot_socola": 1
+      },
+      "source": "chinh_trang_mieng"
+    },
+    {
+      "id": "mc_kem_mcsundae_xot_dau",
+      "name": "Kem McSundae™ xốt Dâu",
+      "price": 35000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_mcsundae_xot_dau": 1
+      },
+      "source": "chinh_trang_mieng"
+    },
+    {
+      "id": "mc_kem_xay_banh_oreo",
+      "name": "Kem Xay Bánh Oreo™",
+      "price": 45000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_xay_banh_oreo": 1
+      },
+      "source": "chinh_trang_mieng"
+    },
+    {
+      "id": "mc_kem_xay_banh_oreo_tra_xanh",
+      "name": "Kem Xay Bánh Oreo™ Trà Xanh",
+      "price": 47000,
+      "kind": "fixed",
+      "qty": {
+        "mc_kem_xay_banh_oreo_tra_xanh": 1
+      },
+      "source": "chinh_trang_mieng"
+    },
+    {
+      "id": "mc_khoai_tay_chien_size_nho",
+      "name": "Khoai Tây Chiên (size nhỏ)",
+      "price": 30000,
+      "kind": "fixed",
+      "qty": {
+        "mc_khoai_tay_chien_size_nho": 1
+      },
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_burger_bo_truyen_thong",
+      "name": "Burger bò truyền thống",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_bo_truyen_thong": 1
+      },
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_burger_bo_pho_mai_323_kcal",
+      "name": "Burger bò phô-mai - 323 Kcal",
+      "price": 49000,
+      "kind": "fixed",
+      "qty": {
+        "mc_burger_bo_pho_mai_323_kcal": 1
+      },
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_ga_ran",
+      "name": "Happy Meal Gà Rán",
+      "price": 85000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_4_ga_vien_vui_ve",
+      "name": "Happy Meal 4 Gà Viên Vui Vẻ",
+      "price": 85000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_burger_bo_pho_mai",
+      "name": "Happy Meal Burger Bò Phô Mai",
+      "price": 85000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_burger_ga",
+      "name": "Happy Meal Burger Gà",
+      "price": 85000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_happy_meal_burger_thit_nuong",
+      "name": "Happy Meal Burger Thịt Nướng",
+      "price": 85000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_phan_an_tre_em"
+    },
+    {
+      "id": "mc_khoai_tay_chien_size_vua",
+      "name": "Khoai Tây Chiên (size vừa)",
+      "price": 33000,
+      "kind": "fixed",
+      "qty": {
+        "mc_khoai_tay_chien_size_vua": 1
+      },
+      "source": "chinh_mon_an_nhe"
+    },
+    {
+      "id": "mc_khoai_tay_chien_size_lon",
+      "name": "Khoai Tây Chiên (size lớn)",
+      "price": 43000,
+      "kind": "fixed",
+      "qty": {
+        "mc_khoai_tay_chien_size_lon": 1
+      },
+      "source": "chinh_mon_an_nhe"
+    },
+    {
+      "id": "mc_salad_lac",
+      "name": "Salad lắc",
+      "price": 39000,
+      "kind": "fixed",
+      "qty": {
+        "mc_salad_lac": 1
+      },
+      "source": "chinh_mon_an_nhe"
+    },
+    {
+      "id": "mc_bap_tach_hat_size_lon",
+      "name": "Bắp tách hạt - size lớn",
+      "price": 40000,
+      "kind": "fixed",
+      "qty": {
+        "mc_bap_tach_hat_size_lon": 1
+      },
+      "source": "chinh_mon_an_nhe"
+    },
+    {
+      "id": "mc_com_ga_ran_1_mieng_kem_nuoc",
+      "name": "Cơm Gà Rán 1 miếng kèm Nước",
+      "price": 53000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_burger_thit_bo_kem_khoai_va_nuoc",
+      "name": "Combo Burger Thịt Bò kèm Khoai và Nước",
+      "price": 49000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_burger_bo_phomai_kem_khoai_va_nuoc",
+      "name": "Combo Burger Bò Phômai kèm Khoai và Nước",
+      "price": 59000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_com_ga_mam_toi_1_mieng_kem_nuoc",
+      "name": "Combo Cơm Gà Mắm Tỏi 1 miếng Kèm Nước",
+      "price": 63000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_burger_bo_nuong_ga_ran",
+      "name": "Combo Burger Bò Nướng + Gà Rán",
+      "price": 69000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_ga_ran_2_mieng",
+      "name": "Combo Gà Rán 2 Miếng",
+      "price": 79000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_1_ga_ran_4_ga_vien_vui_ve",
+      "name": "Combo 1 Gà Rán 4 Gà Viên Vui Vẻ",
+      "price": 69000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_ga_ran_1_mieng",
+      "name": "Combo Gà Rán 1 Miếng",
+      "price": 59000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo_tu_39k"
+    },
+    {
+      "id": "mc_combo_2a",
+      "name": "Combo 2A",
+      "price": 141000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo"
+    },
+    {
+      "id": "mc_combo_2b",
+      "name": "Combo 2B",
+      "price": 189000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo"
+    },
+    {
+      "id": "mc_combo_2c",
+      "name": "Combo 2C",
+      "price": 199000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo"
+    },
+    {
+      "id": "mc_combo_3a",
+      "name": "Combo 3A",
+      "price": 289000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo"
+    },
+    {
+      "id": "mc_combo_3b",
+      "name": "Combo 3B",
+      "price": 299000,
+      "kind": "unresolved",
+      "qty": {},
+      "source": "chinh_combo"
+    }
+  ],
+  "example": {
+    "mc_burger_big_mac": 1
+  }
+}
