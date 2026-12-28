@@ -6,6 +6,7 @@ const {isDeepStrictEqual}=require('node:util');
 const {latest,validate,order}=require('../catalog.cjs');
 const {build:buildMcDonalds}=require('../import-mcdonalds.cjs');
 const {createCollector}=require('./sources.cjs');
+const {configuredFeeds,loadFeeds}=require('./feeds.cjs');
 
 const normalize=name=>name.normalize('NFC').toLocaleLowerCase('vi').replace(/[^\p{L}\d]+/gu,' ').trim();
 const aliases={jollibee:{'1 miếng gà giòn vui vẻ':'chicken'}};
@@ -64,7 +65,7 @@ function compare(menu,groups){
   };
 }
 
-function captureGroups(menu,input,today){
+function captureGroups(menu,input,today,origin='supplied capture'){
   assert(input.menuId===menu.id&&input.scope===menu.scope&&input.channel===menu.channel,'Capture menu scope differs');
   assert(isDeepStrictEqual(input.context,menu.context),'Capture price group differs');
   assert(properDay(input.observed)&&input.observed>=menu.observed&&input.observed<=today,'Capture date is outside the review window');
@@ -72,13 +73,15 @@ function captureGroups(menu,input,today){
   return input.pages.map(({source,rows})=>{
     assert(Object.values(menu.sources).includes(source),'Unknown capture source');
     assert(Array.isArray(rows)&&rows.length,'No capture listings');
-    for(const row of rows){
-      assert(typeof row.name==='string'&&row.name.trim()&&Number.isSafeInteger(row.price)&&row.price>0&&row.price<=1e9,'Invalid captured listing');
-      if(row.offerId){
-        assert(menu.offers.some(o=>o.id===row.offerId&&menu.sources[o.source]===source),'Offer does not belong to this page');
+    const listings=rows.map(({name,price,offerId,details})=>{
+      assert(typeof name==='string'&&name.trim()&&Number.isSafeInteger(price)&&price>0&&price<=1e9,'Invalid captured listing');
+      assert(details===undefined||typeof details==='string','Invalid listing details');
+      if(offerId!==undefined){
+        assert(menu.offers.some(o=>o.id===offerId&&menu.sources[o.source]===source),'Offer does not belong to this page');
       }
-    }
-    return {status:'read',origin:'supplied capture',observed:input.observed,source,rows};
+      return {name,price,offerId,details};
+    });
+    return {status:'read',origin,observed:input.observed,source,rows:listings};
   });
 }
 
@@ -135,7 +138,7 @@ function summary(report){
   return out.join('\n');
 }
 
-async function run(output,{input='review-inputs',offline=false,collector,menus=latest(),
+async function run(output,{input='review-inputs',offline=false,collector,menus=latest(),feedConfig,feedFetcher,
   today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Ho_Chi_Minh'}).format(new Date())}={}){
   assert(properDay(today),'Invalid review date');
   fs.mkdirSync(output);
@@ -145,13 +148,17 @@ async function run(output,{input='review-inputs',offline=false,collector,menus=l
     try{mc=buildMcDonalds(JSON.parse(fs.readFileSync(mcFile,'utf8')))}
     catch(error){mcError=error.message}
   }
+  const feeds=configuredFeeds(feedConfig,menus);
+  const {captures,errors}=await loadFeeds(offline?[]:feeds,feedFetcher);
   const report={today,menus:[],unassignedMcDonalds:mc?.unknown||[]};
   try{
     for(const menu of menus){
       const file=path.join(input,menu.id+'.json');
       let groups;
       try{
-        if(fs.existsSync(file))groups=captureGroups(menu,JSON.parse(fs.readFileSync(file,'utf8')),today);
+        if(captures.has(menu.id))groups=captureGroups(menu,captures.get(menu.id),today,'authorized feed');
+        else if(errors.has(menu.id))throw Error(errors.get(menu.id));
+        else if(fs.existsSync(file))groups=captureGroups(menu,JSON.parse(fs.readFileSync(file,'utf8')),today);
         else if(menu.context?.family==='mcdonalds'&&mcError)throw Error(mcError);
         else if(menu.context?.family==='mcdonalds'&&mc)groups=mcdonaldsGroups(menu,mc,today);
         else if(offline)groups=[{status:'capture-needed',source:menu.sources.main,reason:'Source collection disabled for this run'}];
@@ -181,7 +188,9 @@ async function run(output,{input='review-inputs',offline=false,collector,menus=l
 if(require.main===module){
   const [output,input]=process.argv.slice(2).filter(arg=>arg!=='--offline');
   if(!output)throw Error('Usage: node review/report.cjs NEW_OUTPUT_DIRECTORY [CAPTURE_DIRECTORY] [--offline]');
-  run(output,{input,offline:process.argv.includes('--offline')}).then(result=>{
+  const feedConfig=process.env.MENU_REVIEW_FEEDS;
+  delete process.env.MENU_REVIEW_FEEDS;
+  run(output,{input,feedConfig,offline:process.argv.includes('--offline')}).then(result=>{
     console.log('Reviewed '+result.menus.length+' menu scopes. See '+output+'/report.md.');
   }).catch(error=>{console.error(error);process.exitCode=1});
 }

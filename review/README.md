@@ -41,3 +41,18 @@ node review/report.cjs NEW_REPORT_DIRECTORY
 ```
 
 Use `--offline` with a capture directory to generate a report from supplied evidence. All drafts and reports are written outside the catalog.
+
+## Connecting authorized feeds
+
+The review job can read one or more HTTPS feeds using the optional GitHub Actions secret `MENU_REVIEW_FEEDS`. Configure an array of objects containing `url`, `menuIds` and an optional `bearer`. Each menu is assigned once. The endpoint returns `{"schema":1,"menus":[...]}` with the capture objects documented above. The workflow makes one request per configured feed and compares only the assigned scopes. It reports unavailable or omitted scopes separately. A provider with a different payload needs a small adapter to return this format.
+
+Keep credentials in GitHub Secrets. Ask the provider for permission to include its item data and prices in the public Pages feed. Delivery partners can supply shop-specific delivery listings. Create a reviewed delivery snapshot for the specific store and channel before connecting its feed. Someone with access to a chain price book can supply the official web or dine-in scope.
+
+An identical observation produces a report without a draft. The publisher also rejects date-only revisions in the published catalog. Only an actual menu change creates a new version. Verification dates in the review report are separate from the published snapshot's freshness window.
+
+## Provider options in Vietnam
+
+- Dashmote advertises a licensed restaurant data API tracking GrabFood, ShopeeFood and BeFood in Vietnam. It lists monthly refreshes. Ask for a sample by branch for the eight chains, the latest observation time, and public redistribution rights. Treat delivery data as a separate channel. [Vietnam coverage](https://dashmote.com/food-delivery-data/vietnam) · [Restaurant Data API](https://dashmote.com/restaurant-data-api)
+- KiotViet FnB can retrieve menus by store and price book for authorized partners using OAuth and store identifiers. GrabFood publishes a partner SDK. Be publishes a Food API portal. ShopeeFood documents connecting a merchant's store to iPOS. These are potential merchant or platform arrangements. [KiotViet FnB](https://developers.fnb.kiotviet.vn/docs/integration-api/intro) · [GrabFood SDK](https://github.com/grab/grabfood-api-sdk-go) · [Be Food API](https://developers.be.com.vn/docs/food-api-10/15) · [ShopeeFood iPOS integration](https://merchant.shopeefood.vn/edu/article/huong-dan-tich-hop-iposvn-voi-shopeefood)
+- Google Business Profile exposes structured food menus for managed locations when those merchants have populated them. The request needs business-management OAuth access. [GetFoodMenus documentation](https://developers.google.com/my-business/reference/rest/v4/accounts.locations/getFoodMenus)
+- For Manwah's dine-in prices and Popeyes' first-party menu, Dcorp documents work with Golden Gate and VFBS and sells central menu management. These are leads for an authorized price-book export. A delivery listing cannot verify Manwah's buffet tiers or McDonald’s airport prices. [Golden Gate POS](https://dcorp.com.vn/chuoi-nha-hang-golden-gate) · [VFBS POS](https://dcorp.com.vn/kham-pha-vfbs-chuoi-fb-dang-van-hanh-thuong-hieu-popeyes-dominos-pizza-burger-king) · [Central menu management](https://dcorp.com.vn/vi/products/central-menu-management)

@@ -131,3 +131,51 @@ test('the browser extractors preserve identifiers, delivery scope and promotion 
     await assert.rejects(page.evaluate(extractPopeyes),/before selecting an address/);
   }finally{await browser.close()}
 });
+
+test('one configured feed covers every scope and produces a draft only after a real price change',async()=>{
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'goigon-feed-'));
+  const endpoint='https://menus.example.org/authorized';
+  const menuIds=menus.map(menu=>menu.id);
+  const payload={schema:1,menus:menus.map(menu=>{
+    const {id:menuId,scope,channel,context}=menu;
+    const {name,id,price,source}=menu.offers[0];
+    return {menuId,scope,channel,context,observed:today,pages:[
+      {source:menu.sources[source],rows:[{name,offerId:id,price}]}
+    ]};
+  })};
+  try{
+    const feedConfig=JSON.stringify([{url:endpoint,bearer:'test-only-secret',menuIds}]);
+    let requests=0;
+    const feedFetcher=async(url,options)=>{
+      requests++;
+      assert.equal(url.href,endpoint);
+      assert.equal(options.headers.authorization,'Bearer test-only-secret');
+      assert.equal(options.redirect,'error');
+      return Response.json(payload);
+    };
+    const staleCollector={
+      collect:async()=>{throw Error('The direct website should not be used for a configured feed')},
+      close:async()=>{}
+    };
+    const opts={today,collector:staleCollector,input:tmp,feedConfig,feedFetcher};
+    const unchanged=path.join(tmp,'unchanged');
+    const first=await run(unchanged,opts);
+    assert.equal(requests,1);
+    assert.equal(first.menus.length,18);
+    assert.ok(first.menus.every(menu=>menu.matched===1&&menu.changes.length===0&&menu.sources[0].origin==='authorized feed'));
+    assert.deepEqual(fs.readdirSync(unchanged).sort(),['report.json','report.md']);
+    assert.ok(!JSON.stringify(first).includes('test-only-secret'));
+    payload.menus.find(m=>m.menuId==='kfc').pages[0].rows[0].price+=1000;
+    const changed=path.join(tmp,'changed');
+    const second=await run(changed,opts);
+    assert.equal(requests,2);
+    assert.equal(second.menus.flatMap(menu=>menu.changes).length,1);
+    assert.deepEqual(fs.readdirSync(changed).sort(),['kfc.draft.json','report.json','report.md']);
+    const pending=JSON.parse(fs.readFileSync(path.join(changed,'kfc.draft.json')));
+    assert.throws(()=>validate(pending),/pendingReview/);
+
+    const failed=await run(path.join(tmp,'failed'),{...opts,
+      feedFetcher:async()=>new Response(null,{status:403})});
+    assert.ok(failed.menus.every(menu=>menu.sources[0].reason==='Authorized feed HTTP 403'&&menu.changes.length===0));
+  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
+});

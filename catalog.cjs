@@ -18,12 +18,16 @@ function latest(dir=root){
       assert.equal(v.channel,history[0].channel);
       assert.deepEqual(v.context,history[0].context);
     }
+    for(let i=1;i<history.length;i++){
+      assert(diff(history[i-1],history[i]).length,
+        'Menu content is unchanged in '+folder.name+'/'+history[i].version+'.json');
+    }
     return history.at(-1);
   });
 }
 function diff(old,d){
   const changes=[];
-  for(const key of ['brand','channel','scope','context','items','sources','reviewBy','note','example'])
+  for(const key of ['brand','channel','scope','context','items','sources','note','example'])
     if(!isDeepStrictEqual(old?.[key],d[key])) changes.push({key,before:old?.[key],after:d[key]});
   const prior=new Map(old?.offers.map(o=>[o.id,o]));
   for(const o of d.offers){
@@ -59,8 +63,13 @@ function main([cmd='check',file]){
       assert.deepEqual(d.context,old.context);assert.equal(d.scope,old.scope);assert.equal(d.channel,old.channel);
       assert(order(d,old)>0,'Increment version. Published snapshots are immutable.');
     }
-    console.log(JSON.stringify(diff(old,d),null,2));
+    const changes=diff(old,d);
+    console.log(JSON.stringify(changes,null,2));
     if(cmd==='diff')return;
+    if(old&&!changes.length){
+      console.log('Menu content is unchanged. Keeping '+old.version+'.');
+      return;
+    }
     const dir=path.join(root,d.id);
     fs.mkdirSync(dir,{recursive:true});
     fs.writeFileSync(path.join(dir,d.version+'.json'),JSON.stringify(d,null,2)+'\n',{flag:'wx'});
